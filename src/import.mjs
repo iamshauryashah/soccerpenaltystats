@@ -38,8 +38,14 @@ export async function refreshPenalties(env, date) {
   }
 
   const records = new Map();
-  for (const team of teams) {
-    const data = await requestData("get_shot_map", { team: team.team_id, season, include_shots: true }, key);
+  for (let start = 0; start < teams.length; start += 5) {
+    const batch = teams.slice(start, start + 5);
+    const responses = await Promise.all(batch.map((team) =>
+      requestData("get_shot_map", { team: team.team_id, season, include_shots: true }, key),
+    ));
+    for (let index = 0; index < batch.length; index += 1) {
+      const team = batch[index];
+      const data = responses[index];
     if (!Array.isArray(data?.shots) || data.shots.length >= 2000) {
       throw new Error(`Incomplete shot map for team ${team.team_id}`);
     }
@@ -54,6 +60,7 @@ export async function refreshPenalties(env, date) {
         game_id, event_id, date, period, minute, team: club, player, outcome, body_part,
         x, y, end_x, end_y,
       });
+      }
     }
   }
 
