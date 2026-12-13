@@ -1,3 +1,5 @@
+import { withInitialSchema } from "./database.mjs";
+
 const apiBase = "https://mcp.strikerapi.com/v1/";
 
 async function requestData(endpoint, parameters, key) {
@@ -17,12 +19,12 @@ export async function refreshPenalties(env, date) {
 
   const day = date.toISOString().slice(0, 10);
   const month = day.slice(0, 7);
-  const reservation = await env.DB.prepare(`
+  const reservation = await withInitialSchema(env.DB, () => env.DB.prepare(`
     INSERT INTO monthly_imports (month, attempts, last_attempt_day) VALUES (?, 1, ?)
     ON CONFLICT (month) DO UPDATE
     SET attempts = attempts + 1, last_attempt_day = excluded.last_attempt_day
     WHERE completed = 0 AND attempts < 2 AND last_attempt_day < excluded.last_attempt_day
-  `).bind(month, day).run();
+  `).bind(month, day).run());
   if (!reservation.meta.changes) return;
 
   const key = env.SOCCERSTATSAPI;
@@ -55,7 +57,7 @@ export async function refreshPenalties(env, date) {
     }
   }
 
-  await env.DB.batch([
+  await withInitialSchema(env.DB, () => env.DB.batch([
     env.DB.prepare(`
       INSERT INTO penalty_snapshots (season, refreshed_at, records) VALUES (?, ?, ?)
       ON CONFLICT (season) DO UPDATE SET
@@ -63,5 +65,5 @@ export async function refreshPenalties(env, date) {
       WHERE refreshed_at <= excluded.refreshed_at
     `).bind(season, date.toISOString(), JSON.stringify([...records.values()])),
     env.DB.prepare("UPDATE monthly_imports SET completed = 1 WHERE month = ?").bind(month),
-  ]);
+  ]));
 }

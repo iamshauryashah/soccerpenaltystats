@@ -1,5 +1,6 @@
 import { refreshPenalties } from "./import.mjs";
 import { renderPage } from "./page.mjs";
+import { withInitialSchema } from "./database.mjs";
 
 export default {
   async fetch(request, env) {
@@ -10,9 +11,9 @@ export default {
     }
 
     try {
-      const { results: seasons } = await env.DB.prepare(
+      const { results: seasons } = await withInitialSchema(env.DB, () => env.DB.prepare(
         "SELECT season FROM penalty_snapshots ORDER BY season DESC",
-      ).all();
+      ).all());
       const selected = Number(url.searchParams.get("season"));
       const season = seasons.find((entry) => entry.season === selected)?.season ?? seasons[0]?.season;
       const snapshot = season === undefined ? null : await env.DB.prepare(

@@ -7,7 +7,7 @@ A Cloudflare Worker displays individual Premier League penalty records from Stri
 1. Clone this repository. Use Node.js and Wrangler 4.45 or newer.
 2. Sign in to Cloudflare with `npx wrangler login`.
 3. Create the D1 database with `npx wrangler d1 create soccerpenaltystats`. If you already created it, use the existing database. Set its returned UUID as `database_id` under the D1 binding in `wrangler.toml`.
-4. Apply the schema with `npx wrangler d1 migrations apply DB --remote`.
+4. To apply the schema before deployment, run `npx wrangler d1 migrations apply DB --remote`. The Worker also initializes the tables automatically when it first needs them.
 5. Run `npx wrangler deploy`, then add your [StrikerAPI key](https://strikerapi.com/signup) with `npx wrangler secret put SOCCERSTATSAPI`. Enter the key at Wrangler's prompt. Keep it out of GitHub.
 
 The scheduled Worker checks at 14:00 UTC daily. It imports on the first eligible run each calendar month and skips all remaining days after a success. After a failure it makes one more attempt on a later day. The first deployed import starts on the next scheduled run once the database and key are configured. The site shows the prior snapshot while a refresh runs or fails.
