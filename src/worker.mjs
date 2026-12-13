@@ -43,6 +43,26 @@ async function readStatsBombRecords(env, request) {
   return parseCsv(await response.text());
 }
 
+async function readPremierRecords(env, ctx, url) {
+  const { results: seasons } = await withInitialSchema(env.DB, () => env.DB.prepare(
+    "SELECT season FROM penalty_snapshots ORDER BY season DESC",
+  ).all());
+  if (seasons.length === 0 && env.SOCCERSTATSAPI) {
+    ctx.waitUntil(refreshPenalties(env, new Date()).catch((error) => {
+      console.error("Initial penalty import failed", error.message);
+    }));
+  }
+  const selected = Number(url.searchParams.get("season"));
+  const season = seasons.find((entry) => entry.season === selected)?.season ?? seasons[0]?.season;
+  const snapshot = season === undefined ? null : await env.DB.prepare(
+    "SELECT refreshed_at, records FROM penalty_snapshots WHERE season = ?",
+  ).bind(season).first();
+  return {
+    source: "premier", records: snapshot ? JSON.parse(snapshot.records) : [], seasons,
+    refreshedAt: snapshot?.refreshed_at,
+  };
+}
+
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
@@ -52,43 +72,34 @@ export default {
     }
 
     try {
-      const source = url.searchParams.get("source") === "statsbomb" ? "statsbomb" : "premier";
-      if (source === "statsbomb") {
-        const records = await readStatsBombRecords(env, request);
-        return new Response(request.method === "HEAD" ? null : renderPage(url, {
-          source, records, seasons: [], refreshedAt: null,
-        }), {
-          headers: {
-            "content-type": "text/html; charset=utf-8",
-            "cache-control": "no-store",
-            "x-content-type-options": "nosniff",
-            "content-security-policy": "default-src 'none'; style-src 'self'; form-action 'self'; base-uri 'none'; frame-ancestors 'none'",
-          },
-        });
+      const requestedSource = url.searchParams.get("source");
+      let page;
+      let status = 200;
+      if (requestedSource !== "statsbomb") {
+        try {
+          page = await readPremierRecords(env, ctx, url);
+        } catch (error) {
+          console.error("Could not read Premier League penalty records", error.message);
+          page = { source: "premier", records: [], seasons: [] };
+          status = 503;
+        }
       }
-      const { results: seasons } = await withInitialSchema(env.DB, () => env.DB.prepare(
-        "SELECT season FROM penalty_snapshots ORDER BY season DESC",
-      ).all());
-      if (seasons.length === 0 && env.SOCCERSTATSAPI) {
-        ctx.waitUntil(refreshPenalties(env, new Date()).catch((error) => {
-          console.error("Initial penalty import failed", error.message);
-        }));
+      const useFallback = !requestedSource && page?.records.length === 0;
+      if (requestedSource === "statsbomb" || useFallback) {
+        page = {
+          source: "statsbomb", records: await readStatsBombRecords(env, request),
+          seasons: [], useFallback,
+        };
+        status = 200;
       }
-      const selected = Number(url.searchParams.get("season"));
-      const season = seasons.find((entry) => entry.season === selected)?.season ?? seasons[0]?.season;
-      const snapshot = season === undefined ? null : await env.DB.prepare(
-        "SELECT refreshed_at, records FROM penalty_snapshots WHERE season = ?",
-      ).bind(season).first();
 
-      return new Response(request.method === "HEAD" ? null : renderPage(url, {
-        source, records: snapshot ? JSON.parse(snapshot.records) : [], seasons,
-        refreshedAt: snapshot?.refreshed_at,
-      }), {
+      return new Response(request.method === "HEAD" ? null : renderPage(url, page), {
+        status,
         headers: {
           "content-type": "text/html; charset=utf-8",
           "cache-control": "no-store",
           "x-content-type-options": "nosniff",
-          "content-security-policy": "default-src 'none'; style-src 'self'; form-action 'self'; base-uri 'none'; frame-ancestors 'none'",
+          "content-security-policy": "default-src 'none'; img-src 'self'; style-src 'self'; form-action 'self'; base-uri 'none'; frame-ancestors 'none'",
         },
       });
     } catch (error) {

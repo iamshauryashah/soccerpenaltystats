@@ -54,7 +54,7 @@ function compare(a, b, key, direction) {
   return direction === "asc" ? result : -result;
 }
 
-export function renderPage(url, { source, records, seasons, refreshedAt }) {
+export function renderPage(url, { source, records, seasons, refreshedAt, useFallback }) {
   const definition = sourceDefinitions[source];
   const columns = definition.columns;
   const clubs = [...new Set(records.map((record) => record.team).filter(Boolean))].sort();
@@ -82,6 +82,9 @@ export function renderPage(url, { source, records, seasons, refreshedAt }) {
     })}`);
   }
 
+  const emptyMessage = records.length ? "No records match these filters." : source === "premier"
+    ? 'Premier League records are unavailable. <a href="/?source=statsbomb">Browse StatsBomb penalty records</a>.'
+    : "No penalty records are available.";
   const table = visibleRecords.length ? `
     <div class="table-scroll" role="region" aria-label="Penalty records" tabindex="0">
       <table>
@@ -95,7 +98,7 @@ export function renderPage(url, { source, records, seasons, refreshedAt }) {
           `<tr>${columns.map(([key]) => `<td>${escape(record[key] ?? "—")}</td>`).join("")}</tr>`,
         ).join("")}</tbody>
       </table>
-    </div>` : `<p class="empty">${records.length ? "No records match these filters." : "No penalty records are available."}</p>`;
+    </div>` : `<p class="empty">${emptyMessage}</p>`;
 
   const pager = lastPage > 1 ? `
     <nav class="pager" aria-label="Record pages">
@@ -111,9 +114,9 @@ export function renderPage(url, { source, records, seasons, refreshedAt }) {
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="${escape(definition.description)}">
   <title>${escape(definition.title)}</title>
-  <link rel="icon" href="/favicon.ico?v=2" sizes="any">
-  <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="/favicon.png?v=2">
+  <link rel="icon" href="/favicon.ico?v=3" type="image/x-icon">
+  <link rel="icon" href="/favicon.png?v=3" type="image/png" sizes="256x256">
+  <link rel="apple-touch-icon" href="/favicon.png?v=3">
   <link rel="stylesheet" href="/style.css">
 </head>
 <body>
@@ -123,6 +126,7 @@ export function renderPage(url, { source, records, seasons, refreshedAt }) {
       <p>Source <a href="${definition.sourceLink}">${escape(definition.sourceText)}</a>${refreshedAt ? ` <span class="separator" aria-hidden="true">·</span> Last updated <time datetime="${escape(refreshedAt)}">${escape(refreshedAt.slice(0, 10))} UTC</time>` : ""}</p>
     </header>
     <section aria-label="Records">
+      ${useFallback ? '<p class="notes">Premier League records are unavailable. Showing StatsBomb penalty records.</p>' : ""}
       <form method="get" action="/">
         <label>Dataset<select name="source">${options(Object.entries(sourceDefinitions).map(([key]) => key), source, (key) => sourceDefinitions[key].label)}</select></label>
         ${source === "premier" ? `<label>Season<select name="season">${options(seasons.map((entry) => entry.season), Number(query.get("season")), seasonName)}</select></label>` : ""}
