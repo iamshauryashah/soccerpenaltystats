@@ -1,6 +1,7 @@
 import { refreshPenalties } from "./import.mjs";
 import { renderPage } from "./page.mjs";
 import { withInitialSchema } from "./database.mjs";
+import { combineShootouts } from "./combine-shootouts.mjs";
 
 function parseCsv(text) {
   const rows = [];
@@ -37,9 +38,9 @@ function parseCsv(text) {
   return values.map((value) => Object.fromEntries(headers.map((header, index) => [header, value[index] ?? ""])));
 }
 
-async function readStatsBombRecords(env, request) {
-  const response = await env.ASSETS.fetch(new Request(new URL("/data/StatsBombPenalties.csv", request.url)));
-  if (!response.ok) throw new Error(`StatsBomb asset returned HTTP ${response.status}`);
+async function readCsvAsset(env, request, filename) {
+  const response = await env.ASSETS.fetch(new Request(new URL(`/data/${filename}`, request.url)));
+  if (!response.ok) throw new Error(`${filename} returned HTTP ${response.status}`);
   return parseCsv(await response.text());
 }
 
@@ -86,8 +87,12 @@ export default {
       }
       const useFallback = !requestedSource && page?.records.length === 0;
       if (requestedSource === "statsbomb" || useFallback) {
+        const [statsBomb, kaggle] = await Promise.all([
+          readCsvAsset(env, request, "StatsBombPenalties.csv"),
+          readCsvAsset(env, request, "WorldCupShootouts.csv"),
+        ]);
         page = {
-          source: "statsbomb", records: await readStatsBombRecords(env, request),
+          source: "statsbomb", records: combineShootouts(statsBomb, kaggle),
           seasons: [], useFallback,
         };
         status = 200;

@@ -14,20 +14,21 @@ const sourceDefinitions = {
     notes: "Coordinates use StrikerAPI’s pitch scale. An em dash indicates a missing value.",
   },
   statsbomb: {
-    label: "StatsBomb-derived penalty records",
-    title: "StatsBomb Penalty Records",
-    description: "Browse raw penalty records derived from StatsBomb open event data.",
+    label: "StatsBomb + World Cup (Kaggle)",
+    title: "Combined Penalty Records",
+    description: "Browse StatsBomb penalty records and World Cup shootout records with recorded keeper dives.",
     sourceLink: "https://github.com/SamiAGOURRAM/penalty-prediction",
-    sourceText: "StatsBomb-derived dataset",
+    sourceText: "StatsBomb-derived data",
     columns: [
       ["match_id", "Match ID"], ["competition", "Competition"], ["season", "Season"],
       ["period", "Period"], ["minute", "Minute"], ["is_shootout", "Shootout"],
-      ["shootout_kick_order", "Shootout order"], ["team", "Club"], ["kicker", "Kicker"],
+      ["shootout_kick_order", "Team kick order"], ["kick_number", "Shootout kick #"],
+      ["team", "Team"], ["kicker", "Kicker"],
       ["body_part", "Body part"], ["outcome", "Outcome"],
-      ["end_x", "End X"], ["end_y", "End Y"], ["end_z", "End Z"], ["direction", "Direction"],
-      ["keeper_dive", "Keeper dive"],
+      ["end_x", "End X"], ["end_y", "End Y"], ["end_z", "End Z"], ["direction", "Shot direction (StatsBomb code)"],
+      ["zone", "Kaggle shot zone"], ["keeper_dive", "Keeper dive"], ["data_source", "Dataset"],
     ],
-    notes: "StatsBomb-derived records include the shot endpoint coordinates. End Z is the height coordinate when present. Keeper dive is marked Not recorded because StatsBomb does not provide that field.",
+    notes: "Keeper dive is from the shooter’s view. Center is the source’s center category. A dash indicates unavailable data. End Z is the shot endpoint height.",
   },
 };
 const pageSize = 25;
@@ -63,11 +64,14 @@ export function renderPage(url, { source, records, seasons, refreshedAt, useFall
   const player = (query.get("player") ?? "").trim().slice(0, 100);
   const club = clubs.find((value) => value === query.get("club")) ?? "";
   const outcome = outcomes.find((value) => value === query.get("outcome")) ?? "";
+  const diveOptions = ["Recorded", "Left", "Center", "Right"];
+  const dive = source === "statsbomb" ? diveOptions.find((value) => value === query.get("dive")) ?? "" : "";
   const sort = columns.find(([key]) => key === query.get("sort"))?.[0] ?? columns[0][0];
   const direction = query.get("direction") === "asc" ? "asc" : "desc";
   const filtered = records.filter((record) =>
     (!player || String(record.player ?? record.kicker ?? "").toLowerCase().includes(player.toLowerCase())) &&
-    (!club || record.team === club) && (!outcome || record.outcome === outcome),
+    (!club || record.team === club) && (!outcome || record.outcome === outcome) &&
+    (!dive || (dive === "Recorded" ? Boolean(record.keeper_dive) : record.keeper_dive === dive)),
   );
   filtered.sort((a, b) => compare(a, b, sort, direction) ||
     compare(a, b, "match_id", "asc") || compare(a, b, "event_id", "asc"));
@@ -78,12 +82,12 @@ export function renderPage(url, { source, records, seasons, refreshedAt, useFall
 
   function link(changes) {
     return escape(`/?${new URLSearchParams({
-      source, season: query.get("season") ?? "", player, club, outcome, sort, direction, ...changes,
+      source, season: query.get("season") ?? "", player, club, outcome, dive, sort, direction, ...changes,
     })}`);
   }
 
   const emptyMessage = records.length ? "No records match these filters." : source === "premier"
-    ? 'Premier League records are unavailable. <a href="/?source=statsbomb">Browse StatsBomb penalty records</a>.'
+    ? 'Premier League records are unavailable. <a href="/?source=statsbomb">Browse the combined penalty records</a>.'
     : "No penalty records are available.";
   const table = visibleRecords.length ? `
     <div class="table-scroll" role="region" aria-label="Penalty records" tabindex="0">
@@ -123,16 +127,17 @@ export function renderPage(url, { source, records, seasons, refreshedAt, useFall
   <main>
     <header>
       <h1>${escape(definition.title)}</h1>
-      <p>Source <a href="${definition.sourceLink}">${escape(definition.sourceText)}</a>${refreshedAt ? ` <span class="separator" aria-hidden="true">·</span> Last updated <time datetime="${escape(refreshedAt)}">${escape(refreshedAt.slice(0, 10))} UTC</time>` : ""}</p>
+      <p>Source <a href="${definition.sourceLink}">${escape(definition.sourceText)}</a>${source === "statsbomb" ? ' and <a href="https://www.kaggle.com/datasets/luigibizarro/world-cup-penalty-shootouts-1982-2022">World Cup data (Kaggle)</a>' : ""}${refreshedAt ? ` <span class="separator" aria-hidden="true">·</span> Last updated <time datetime="${escape(refreshedAt)}">${escape(refreshedAt.slice(0, 10))} UTC</time>` : ""}</p>
     </header>
     <section aria-label="Records">
-      ${useFallback ? '<p class="notes">Premier League records are unavailable. Showing StatsBomb penalty records.</p>' : ""}
+      ${useFallback ? '<p class="notes">Premier League records are unavailable. Showing the combined penalty records.</p>' : ""}
       <form method="get" action="/">
         <label>Dataset<select name="source">${options(Object.entries(sourceDefinitions).map(([key]) => key), source, (key) => sourceDefinitions[key].label)}</select></label>
         ${source === "premier" ? `<label>Season<select name="season">${options(seasons.map((entry) => entry.season), Number(query.get("season")), seasonName)}</select></label>` : ""}
         <label>Player<input type="search" name="player" value="${escape(player)}" maxlength="100"></label>
         <label>Club<select name="club"><option value="">All clubs</option>${options(clubs, club)}</select></label>
         <label>Outcome<select name="outcome"><option value="">All outcomes</option>${options(outcomes, outcome)}</select></label>
+        ${source === "statsbomb" ? `<label>Keeper dive<select name="dive"><option value="">All kicks</option>${options(diveOptions, dive)}</select></label>` : ""}
         <input type="hidden" name="sort" value="${escape(sort)}">
         <input type="hidden" name="direction" value="${escape(direction)}">
         <button type="submit">Apply filters</button>
