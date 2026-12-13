@@ -1,6 +1,3 @@
-Warning: truncated output (original token count: 26547)
-Total output lines: 1033
-
 match_id,competition,season,period,minute,is_shootout,shootout_kick_order,team,kicker,kicker_id,body_part,outcome,end_y,direction
 303532,La Liga,2019/2020,2,68,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,43.6,L
 303504,La Liga,2019/2020,1,37,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,42.4,L
@@ -282,7 +279,454 @@ match_id,competition,season,period,minute,is_shootout,shootout_kick_order,team,k
 3941020,UEFA Euro,2024,5,121,True,2.0,Slovenia,Jure Balkovec,30940.0,Left Foot,Saved,37.3,R
 3941020,UEFA Euro,2024,5,122,True,3.0,Portugal,Bruno Miguel Borges Fernandes,5204.0,Right Foot,Goal,37.1,R
 3941020,UEFA Euro,2024,5,123,True,3.0,Slovenia,Benjamin Verbič,16510.0,Right Foot,Saved,37.1,R
-3941020,UEFA Euro,2024,5,124,True,4.0,Portugal,Bernardo Mo…11547 tokens truncated…,Copa America,2024,5,126,True,5.0,Venezuela,Jhonder Leonel Cádiz Fernández,11162.0,Right Foot,Goal,42.5,L
+3941020,UEFA Euro,2024,5,124,True,4.0,Portugal,Bernardo Mota Veiga de Carvalho e Silva,3193.0,Left Foot,Goal,43.8,L
+3940983,UEFA Euro,2024,2,52,False,,Germany,Kai Havertz,8966.0,Left Foot,Goal,43.7,L
+3930183,UEFA Euro,2024,1,36,False,,Romania,Răzvan Gabriel Marin,16344.0,Right Foot,Goal,37.0,R
+3930158,UEFA Euro,2024,1,45,False,,Germany,Kai Havertz,8966.0,Left Foot,Goal,38.3,R
+68322,La Liga,2005/2006,1,47,False,,Barcelona,Samuel Eto''o Fils,19298.0,Right Foot,Goal,37.2,R
+69164,La Liga,2005/2006,2,80,False,,Barcelona,Ronaldo de Assis Moreira,25879.0,Right Foot,Goal,36.4,R
+68324,La Liga,2005/2006,2,68,False,,Barcelona,Ronaldo de Assis Moreira,25879.0,Right Foot,Off T,35.5,R
+68354,La Liga,2005/2006,1,3,False,,Barcelona,Ronaldo de Assis Moreira,25879.0,Right Foot,Saved,38.1,R
+68354,La Liga,2005/2006,2,56,False,,Barcelona,Ronaldo de Assis Moreira,25879.0,Right Foot,Goal,36.7,R
+68354,La Liga,2005/2006,2,70,False,,Racing Santander,Francisco Javier Casquero Paredes,26144.0,Right Foot,Goal,42.7,L
+68351,La Liga,2005/2006,2,79,False,,Barcelona,Ronaldo de Assis Moreira,25879.0,Right Foot,Goal,43.3,L
+68317,La Liga,2005/2006,2,78,False,,Barcelona,Ronaldo de Assis Moreira,25879.0,Right Foot,Goal,36.9,R
+68342,La Liga,2005/2006,1,37,False,,Barcelona,Ronaldo de Assis Moreira,25879.0,Right Foot,Goal,42.5,L
+69250,La Liga,2009/2010,2,86,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,44.0,L
+69240,La Liga,2009/2010,2,93,False,,Getafe,Roberto Soldado Rillo,26009.0,Right Foot,Goal,38.5,C
+69227,La Liga,2009/2010,2,90,False,,Barcelona,Zlatan Ibrahimović,3672.0,Right Foot,Goal,36.8,R
+3803000,Ligue 1,2021/2022,2,70,False,,Paris Saint-Germain,Neymar da Silva Santos Junior,4320.0,Right Foot,Goal,36.6,R
+3802665,Ligue 1,2021/2022,2,59,False,,Paris Saint-Germain,Kylian Mbappé Lottin,3009.0,Right Foot,Goal,43.7,L
+3802752,Ligue 1,2021/2022,2,65,False,,Paris Saint-Germain,Neymar da Silva Santos Junior,4320.0,Right Foot,Goal,41.9,L
+3802983,Ligue 1,2021/2022,1,49,False,,Paris Saint-Germain,Kylian Mbappé Lottin,3009.0,Right Foot,Goal,36.7,R
+3802683,Ligue 1,2021/2022,1,11,False,,Paris Saint-Germain,Kylian Mbappé Lottin,3009.0,Right Foot,Goal,37.0,R
+3802930,Ligue 1,2021/2022,1,24,False,,Paris Saint-Germain,Neymar da Silva Santos Junior,4320.0,Right Foot,Goal,37.4,R
+3802930,Ligue 1,2021/2022,2,48,False,,Troyes,Florian Tardieu,7219.0,Right Foot,Goal,40.0,C
+3802839,Ligue 1,2021/2022,1,50,False,,Nantes,Ludovic Blas,3235.0,Left Foot,Goal,38.8,C
+3802839,Ligue 1,2021/2022,2,58,False,,Paris Saint-Germain,Neymar da Silva Santos Junior,4320.0,Right Foot,Saved,41.9,L
+3901259,Ligue 1,2015/2016,2,81,False,,Olympique de Marseille,Steven Fletcher,9554.0,Left Foot,Saved,42.8,L
+3829509,Ligue 1,2015/2016,1,20,False,,Olympique de Marseille,Michy Batshuayi Tunga,3457.0,Right Foot,Goal,42.6,L
+3901162,Ligue 1,2015/2016,2,63,False,,Stade Malherbe Caen,Julien Féret,2959.0,Right Foot,Goal,36.6,R
+3900608,Ligue 1,2015/2016,1,40,False,,Stade Malherbe Caen,Andy Delort,3038.0,Right Foot,Goal,43.7,L
+3900559,Ligue 1,2015/2016,1,18,False,,Gazélec Ajaccio,Jacques Zoua Daogari,401505.0,Right Foot,Goal,43.5,L
+3900562,Ligue 1,2015/2016,2,84,False,,Stade Malherbe Caen,Andy Delort,3038.0,Right Foot,Saved,38.2,R
+3829472,Ligue 1,2015/2016,1,24,False,,Lyon,Alexandre Lacazette,3451.0,Right Foot,Goal,36.5,R
+3900596,Ligue 1,2015/2016,2,93,False,,Guingamp,Thibault Giresse,4434.0,Left Foot,Goal,37.2,R
+3900601,Ligue 1,2015/2016,1,40,False,,Montpellier,Jonas Martin,2950.0,Right Foot,Goal,36.6,R
+3901262,Ligue 1,2015/2016,1,13,False,,Stade Malherbe Caen,Andy Delort,3038.0,Right Foot,Goal,36.5,R
+3901257,Ligue 1,2015/2016,1,40,False,,Lille,Éderzito António Macedo Lopes,15996.0,Right Foot,Goal,36.7,R
+3901256,Ligue 1,2015/2016,1,31,False,,AS Monaco,Fábio Henrique Tavares,3247.0,Right Foot,Goal,41.9,L
+3901255,Ligue 1,2015/2016,1,30,False,,Toulouse,Martin Braithwaite Christensen,4447.0,Right Foot,Off T,40.8,C
+3901254,Ligue 1,2015/2016,2,55,False,,Stade de Reims,Grejohn Kyei,7367.0,Right Foot,Goal,37.3,R
+3901246,Ligue 1,2015/2016,1,45,False,,Caen,Andy Delort,3038.0,Right Foot,Goal,36.7,R
+3901243,Ligue 1,2015/2016,2,49,False,,Angers,Thomas Mangani,3185.0,Left Foot,Post,42.8,L
+3901237,Ligue 1,2015/2016,1,4,False,,Toulouse,Wissam Ben Yedder,6723.0,Right Foot,Saved,37.5,R
+3901230,Ligue 1,2015/2016,2,62,False,,Gazélec Ajaccio,Mohamed Larbi,10616.0,Right Foot,Goal,42.5,L
+3901224,Ligue 1,2015/2016,2,55,False,,OGC Nice,Hatem Ben Arfa,16462.0,Left Foot,Goal,42.0,L
+3901217,Ligue 1,2015/2016,2,60,False,,Troyes,Benjamin Nivet,3002.0,Right Foot,Goal,38.0,R
+3901213,Ligue 1,2015/2016,1,32,False,,OGC Nice,Hatem Ben Arfa,16462.0,Left Foot,Goal,37.7,R
+3901208,Ligue 1,2015/2016,2,55,False,,Paris Saint-Germain,Lucas Rodrigues Moura da Silva,3745.0,Right Foot,Goal,37.1,R
+3901205,Ligue 1,2015/2016,2,46,False,,Lorient,Abdul Majeed Waris,7615.0,Right Foot,Goal,41.7,L
+3901201,Ligue 1,2015/2016,2,55,False,,Bastia,Gaël Danic,7349.0,Left Foot,Goal,40.3,C
+3901194,Ligue 1,2015/2016,2,90,False,,AS Monaco,Vágner Silva de Souza,18953.0,Right Foot,Saved,42.4,L
+3901193,Ligue 1,2015/2016,2,67,False,,AS Monaco,Fábio Henrique Tavares,3247.0,Right Foot,Goal,40.3,C
+3901187,Ligue 1,2015/2016,2,90,False,,Angers,Thomas Mangani,3185.0,Left Foot,Goal,40.5,C
+3901186,Ligue 1,2015/2016,2,93,False,,Lyon,Alexandre Lacazette,3451.0,Right Foot,Goal,42.8,L
+3901183,Ligue 1,2015/2016,2,74,False,,Paris Saint-Germain,Edinson Roberto Cavani Gómez,4319.0,Right Foot,Saved,38.0,R
+3901176,Ligue 1,2015/2016,2,49,False,,Toulouse,Wissam Ben Yedder,6723.0,Right Foot,Goal,43.4,L
+3901176,Ligue 1,2015/2016,2,85,False,,Toulouse,Martin Braithwaite Christensen,4447.0,Right Foot,Goal,36.4,R
+3901165,Ligue 1,2015/2016,1,37,False,,Bordeaux,Cheick Tidiane Diabaté,7130.0,Right Foot,Goal,37.0,R
+3901156,Ligue 1,2015/2016,2,65,False,,Guingamp,Thibault Giresse,4434.0,Left Foot,Goal,43.3,L
+3901156,Ligue 1,2015/2016,2,78,False,,Angers,Billy Ketkeophomphone,4441.0,Right Foot,Goal,38.6,C
+3900636,Ligue 1,2015/2016,2,78,False,,Lorient,Benjamin Moukandjo Bilé,33178.0,Right Foot,Goal,36.6,R
+3900628,Ligue 1,2015/2016,2,88,False,,Rennes,Ousmane Dembélé,5477.0,Right Foot,Goal,43.3,L
+3900627,Ligue 1,2015/2016,1,44,False,,Saint-Étienne,Alexander Toft Søderlund,3423.0,Right Foot,Saved to Post,38.9,C
+3900603,Ligue 1,2015/2016,2,63,False,,Toulouse,Wissam Ben Yedder,6723.0,Right Foot,Goal,36.5,R
+3900603,Ligue 1,2015/2016,2,88,False,,Toulouse,Wissam Ben Yedder,6723.0,Right Foot,Saved,38.3,R
+3900598,Ligue 1,2015/2016,1,38,False,,Toulouse,Wissam Ben Yedder,6723.0,Right Foot,Saved,36.5,R
+3900593,Ligue 1,2015/2016,1,24,False,,Lille,Sofiane Boufal,3625.0,Right Foot,Goal,36.7,R
+3900583,Ligue 1,2015/2016,1,20,False,,Rennes,Fallou Diagne,3022.0,Right Foot,Goal,37.0,R
+3900583,Ligue 1,2015/2016,1,38,False,,Rennes,Fallou Diagne,3022.0,Right Foot,Goal,43.0,L
+3900549,Ligue 1,2015/2016,2,78,False,,Saint-Étienne,Valentin Eysseric,4254.0,Right Foot,Goal,43.6,L
+3900540,Ligue 1,2015/2016,1,43,False,,Paris Saint-Germain,Zlatan Ibrahimović,3672.0,Right Foot,Goal,36.9,R
+3900529,Ligue 1,2015/2016,2,86,False,,Saint-Étienne,Valentin Eysseric,4254.0,Right Foot,Goal,36.6,R
+3900522,Ligue 1,2015/2016,1,30,False,,Toulouse,Martin Braithwaite Christensen,4447.0,Right Foot,Goal,38.2,R
+3900521,Ligue 1,2015/2016,2,57,False,,Paris Saint-Germain,Zlatan Ibrahimović,3672.0,Right Foot,Goal,43.2,L
+3900519,Ligue 1,2015/2016,2,95,False,,Rennes,Giovanni-Guy Yann Sio,3018.0,Left Foot,Saved,38.6,C
+3900514,Ligue 1,2015/2016,1,41,False,,Guingamp,Jimmy Briand,3213.0,Right Foot,Saved,37.1,R
+3829495,Ligue 1,2015/2016,1,40,False,,Lyon,Alexandre Lacazette,3451.0,Right Foot,Post,38.8,C
+3829496,Ligue 1,2015/2016,1,42,False,,Angers,Abdoul Razzagui Camara,3078.0,Left Foot,Saved,36.6,R
+3829466,Ligue 1,2015/2016,2,56,False,,Angers,Thomas Mangani,3185.0,Left Foot,Goal,43.2,L
+3900622,Ligue 1,2015/2016,2,81,False,,Bastia,Floyd Ayité,15689.0,Right Foot,Goal,37.2,R
+3900580,Ligue 1,2015/2016,2,79,False,,OGC Nice,Hatem Ben Arfa,16462.0,Left Foot,Goal,41.6,L
+3900580,Ligue 1,2015/2016,2,83,False,,OGC Nice,Hatem Ben Arfa,16462.0,Left Foot,Goal,37.9,R
+3900579,Ligue 1,2015/2016,1,13,False,,Saint-Étienne,Nolan Roux,3179.0,Right Foot,Goal,43.0,L
+3900572,Ligue 1,2015/2016,2,50,False,,AS Monaco,Fábio Henrique Tavares,3247.0,Right Foot,Goal,36.7,R
+3900564,Ligue 1,2015/2016,1,4,False,,AS Monaco,Lacina Traoré,3553.0,Left Foot,Saved,42.7,L
+3900558,Ligue 1,2015/2016,2,81,False,,AS Monaco,Fábio Henrique Tavares,3247.0,Right Foot,Goal,36.3,R
+3900557,Ligue 1,2015/2016,2,76,False,,Paris Saint-Germain,Zlatan Ibrahimović,3672.0,Right Foot,Goal,36.6,R
+3900553,Ligue 1,2015/2016,2,77,False,,Stade de Reims,Diego Rigonato Rodrigues,7363.0,Left Foot,Goal,42.4,L
+3900542,Ligue 1,2015/2016,2,69,False,,Stade Malherbe Caen,Andy Delort,3038.0,Right Foot,Goal,43.7,L
+3900524,Ligue 1,2015/2016,1,30,False,,Lorient,Benjamin Moukandjo Bilé,33178.0,Right Foot,Goal,39.0,C
+3900502,Ligue 1,2015/2016,2,61,False,,Troyes,Benjamin Nivet,3002.0,Right Foot,Goal,37.4,R
+3900502,Ligue 1,2015/2016,2,91,False,,Lorient,Benjamin Moukandjo Bilé,33178.0,Right Foot,Goal,42.4,L
+3900500,Ligue 1,2015/2016,2,82,False,,Angers,Thomas Mangani,3185.0,Left Foot,Saved,37.3,R
+3900493,Ligue 1,2015/2016,2,77,False,,Lyon,Claudio Beauvue,6600.0,Right Foot,Goal,42.6,L
+3900492,Ligue 1,2015/2016,2,63,False,,Lorient,Benjamin Moukandjo Bilé,33178.0,Right Foot,Goal,43.7,L
+3829501,Ligue 1,2015/2016,2,64,False,,Rennes,Pedro Henrique Konzen Medina da Silva,16503.0,Right Foot,Saved,37.3,R
+3829500,Ligue 1,2015/2016,1,40,False,,Paris Saint-Germain,Zlatan Ibrahimović,3672.0,Right Foot,Goal,38.1,R
+3829500,Ligue 1,2015/2016,1,43,False,,Paris Saint-Germain,Zlatan Ibrahimović,3672.0,Right Foot,Goal,38.0,R
+3829500,Ligue 1,2015/2016,2,54,False,,Marseille,Abdelaziz Barrada,23933.0,Right Foot,Saved,38.0,R
+3829498,Ligue 1,2015/2016,2,63,False,,Lorient,Abdul Majeed Waris,7615.0,Right Foot,Goal,37.9,R
+3829493,Ligue 1,2015/2016,1,42,False,,Lille,Sofiane Boufal,3625.0,Right Foot,Goal,37.0,R
+3829493,Ligue 1,2015/2016,2,71,False,,Montpellier,Ryad Boudebouz,6661.0,Left Foot,Post,36.1,R
+3829491,Ligue 1,2015/2016,1,37,False,,Angers,Thomas Mangani,3185.0,Left Foot,Goal,40.1,C
+3829491,Ligue 1,2015/2016,2,78,False,,Olympique de Marseille,Michy Batshuayi Tunga,3457.0,Right Foot,Goal,36.6,R
+3829490,Ligue 1,2015/2016,2,82,False,,Saint-Étienne,Jean-Christophe Bahebeck,8469.0,Right Foot,Off T,38.3,R
+3829482,Ligue 1,2015/2016,1,19,False,,Stade de Reims,"David N""Gog",401453.0,Right Foot,Saved,37.5,R
+3829481,Ligue 1,2015/2016,2,94,False,,AS Monaco,Fábio Henrique Tavares,3247.0,Right Foot,Goal,36.5,R
+3829473,Ligue 1,2015/2016,2,86,False,,Paris Saint-Germain,Zlatan Ibrahimović,3672.0,Right Foot,Saved,37.6,R
+3829467,Ligue 1,2015/2016,1,31,False,,Montpellier,Jonas Martin,2950.0,Right Foot,Goal,43.8,L
+3829463,Ligue 1,2015/2016,2,72,False,,Rennes,Paul-Georges Ntep de Madiba,4900.0,Right Foot,Saved,37.9,R
+3829462,Ligue 1,2015/2016,1,16,False,,AS Monaco,Fábio Henrique Tavares,3247.0,Right Foot,Goal,37.1,R
+3829452,Ligue 1,2015/2016,1,39,False,,Bordeaux,Wahbi Khazri,3196.0,Right Foot,Saved,38.0,R
+3829449,Ligue 1,2015/2016,2,66,False,,Rennes,Sylvain Armand,40699.0,Left Foot,Saved,37.9,R
+3829443,Ligue 1,2015/2016,1,2,False,,Guingamp,Sloan Privat,4799.0,Left Foot,Saved,37.1,R
+3829431,Ligue 1,2015/2016,2,90,False,,Lorient,Benjamin Moukandjo Bilé,33178.0,Right Foot,Goal,43.2,L
+3829427,Ligue 1,2015/2016,1,5,False,,OGC Nice,Hatem Ben Arfa,16462.0,Left Foot,Goal,36.4,R
+3829417,Ligue 1,2015/2016,1,44,False,,Gazélec Ajaccio,Mohamed Larbi,10616.0,Right Foot,Off T,42.7,L
+3788758,UEFA Euro,2020,2,56,False,,North Macedonia,Ezgjan Alioski,4713.0,Left Foot,Saved,42.3,L
+3788758,UEFA Euro,2020,2,83,False,,Ukraine,Ruslan Malinovskiy,16557.0,Left Foot,Saved,37.6,R
+3788773,UEFA Euro,2020,1,30,False,,Portugal,Cristiano Ronaldo dos Santos Aveiro,5207.0,Right Foot,Goal,38.4,R
+3788773,UEFA Euro,2020,1,46,False,,France,Karim Benzema,19677.0,Right Foot,Goal,37.5,R
+3788773,UEFA Euro,2020,2,59,False,,Portugal,Cristiano Ronaldo dos Santos Aveiro,5207.0,Right Foot,Goal,36.8,R
+3788761,UEFA Euro,2020,2,76,False,,Sweden,Emil Peter Forsberg,5625.0,Right Foot,Goal,42.6,L
+3788760,UEFA Euro,2020,1,36,False,,Czech Republic,Patrik Schick,7044.0,Left Foot,Goal,36.4,R
+3795108,UEFA Euro,2020,5,120,True,1.0,Spain,Sergio Busquets i Burgos,5203.0,Right Foot,Post,36.1,R
+3795108,UEFA Euro,2020,5,121,True,1.0,Switzerland,Mario Gavranović,5834.0,Right Foot,Goal,36.6,R
+3795108,UEFA Euro,2020,5,121,True,2.0,Spain,Daniel Olmo Carvajal,16532.0,Right Foot,Goal,36.6,R
+3795108,UEFA Euro,2020,5,122,True,2.0,Switzerland,Fabian Lukas Schär,5537.0,Right Foot,Saved,37.3,R
+3795108,UEFA Euro,2020,5,123,True,3.0,Spain,Rodrigo Hernández Cascante,6765.0,Right Foot,Saved,42.4,L
+3795108,UEFA Euro,2020,5,124,True,3.0,Switzerland,Manuel Obafemi Akanji,5549.0,Right Foot,Saved,37.4,R
+3795108,UEFA Euro,2020,5,125,True,4.0,Spain,Gerard Moreno Balaguero,6766.0,Left Foot,Goal,43.5,L
+3795108,UEFA Euro,2020,5,125,True,4.0,Switzerland,Ruben Vargas,30401.0,Right Foot,Off T,38.7,C
+3795108,UEFA Euro,2020,5,127,True,5.0,Spain,Mikel Oyarzabal Ugarte,6685.0,Left Foot,Goal,43.3,L
+3795107,UEFA Euro,2020,1,46,False,,Belgium,Romelu Lukaku Menama,3289.0,Left Foot,Goal,41.8,L
+3795220,UEFA Euro,2020,5,120,True,1.0,Italy,Manuel Locatelli,7038.0,Right Foot,Saved,37.4,R
+3795220,UEFA Euro,2020,5,120,True,1.0,Spain,Daniel Olmo Carvajal,16532.0,Right Foot,Off T,36.7,R
+3795220,UEFA Euro,2020,5,121,True,2.0,Italy,Andrea Belotti,7471.0,Right Foot,Goal,36.9,R
+3795220,UEFA Euro,2020,5,122,True,2.0,Spain,Gerard Moreno Balaguero,6766.0,Left Foot,Goal,42.8,L
+3795220,UEFA Euro,2020,5,123,True,3.0,Italy,Leonardo Bonucci,7173.0,Right Foot,Goal,42.9,L
+3795220,UEFA Euro,2020,5,123,True,3.0,Spain,Thiago Alcântara do Nascimento,5208.0,Right Foot,Goal,36.8,R
+3795220,UEFA Euro,2020,5,124,True,4.0,Italy,Federico Bernardeschi,7777.0,Left Foot,Goal,43.2,L
+3795220,UEFA Euro,2020,5,125,True,4.0,Spain,Álvaro Borja Morata Martín,3477.0,Right Foot,Saved,42.3,L
+3795220,UEFA Euro,2020,5,126,True,5.0,Italy,Jorge Luiz Frello Filho,7024.0,Right Foot,Goal,43.2,L
+3795506,UEFA Euro,2020,5,120,True,1.0,Italy,Domenico Berardi,7131.0,Left Foot,Goal,37.2,R
+3795506,UEFA Euro,2020,5,120,True,1.0,England,Harry Kane,10955.0,Right Foot,Goal,36.6,R
+3795506,UEFA Euro,2020,5,121,True,2.0,Italy,Andrea Belotti,7471.0,Right Foot,Saved,42.1,L
+3795506,UEFA Euro,2020,5,122,True,2.0,England,Harry Maguire,3336.0,Right Foot,Goal,43.2,L
+3795506,UEFA Euro,2020,5,123,True,3.0,Italy,Leonardo Bonucci,7173.0,Right Foot,Goal,37.6,R
+3795506,UEFA Euro,2020,5,124,True,3.0,England,Marcus Rashford,3318.0,Right Foot,Post,35.8,R
+3795506,UEFA Euro,2020,5,125,True,4.0,Italy,Federico Bernardeschi,7777.0,Left Foot,Goal,40.1,C
+3795506,UEFA Euro,2020,5,125,True,4.0,England,Jadon Sancho,12423.0,Right Foot,Saved,42.5,L
+3795506,UEFA Euro,2020,5,126,True,5.0,Italy,Jorge Luiz Frello Filho,7024.0,Right Foot,Saved to Post,37.9,R
+3795506,UEFA Euro,2020,5,127,True,5.0,England,Bukayo Saka,22084.0,Left Foot,Saved,42.0,L
+3788769,UEFA Euro,2020,2,69,False,,Russia,Artem Dzyuba,5195.0,Right Foot,Goal,40.3,C
+3788755,UEFA Euro,2020,2,60,False,,Wales,Gareth Frank Bale,6399.0,Left Foot,Off T,35.6,R
+3788762,UEFA Euro,2020,2,57,False,,Spain,Gerard Moreno Balaguero,6766.0,Left Foot,Post,36.0,R
+3795221,UEFA Euro,2020,3,103,False,,England,Harry Kane,10955.0,Right Foot,Saved,42.7,L
+3794691,UEFA Euro,2020,2,54,False,,Switzerland,Ricardo Iván Rodríguez Araya,5544.0,Left Foot,Saved,37.2,R
+3794691,UEFA Euro,2020,5,120,True,2.0,Switzerland,Mario Gavranović,5834.0,Right Foot,Goal,37.4,R
+3794691,UEFA Euro,2020,5,121,True,1.0,France,Paul Pogba,20004.0,Right Foot,Goal,36.7,R
+3794691,UEFA Euro,2020,5,122,True,3.0,Switzerland,Fabian Lukas Schär,5537.0,Right Foot,Goal,43.1,L
+3794691,UEFA Euro,2020,5,123,True,2.0,France,Olivier Giroud,3604.0,Left Foot,Goal,42.8,L
+3794691,UEFA Euro,2020,5,124,True,4.0,Switzerland,Manuel Obafemi Akanji,5549.0,Right Foot,Goal,36.4,R
+3794691,UEFA Euro,2020,5,125,True,3.0,France,Marcus Thuram,2972.0,Right Foot,Goal,36.6,R
+3794691,UEFA Euro,2020,5,125,True,5.0,Switzerland,Ruben Vargas,30401.0,Right Foot,Goal,37.1,R
+3794691,UEFA Euro,2020,5,126,True,4.0,France,Presnel Kimpembe,2999.0,Left Foot,Goal,43.2,L
+3794691,UEFA Euro,2020,5,127,True,6.0,Switzerland,Admir Mehmedi,8219.0,Right Foot,Goal,43.5,L
+3794691,UEFA Euro,2020,5,128,True,5.0,France,Kylian Mbappé Lottin,3009.0,Right Foot,Saved,37.6,R
+3788756,UEFA Euro,2020,1,10,False,,Netherlands,Memphis Depay,2988.0,Right Foot,Goal,37.1,R
+3788752,UEFA Euro,2020,2,86,False,,Portugal,Cristiano Ronaldo dos Santos Aveiro,5207.0,Right Foot,Goal,42.7,L
+3788742,UEFA Euro,2020,2,73,False,,Denmark,Pierre-Emile Højbjerg,3570.0,Right Foot,Saved,42.6,L
+3788775,UEFA Euro,2020,1,11,False,,Spain,Álvaro Borja Morata Martín,3477.0,Right Foot,Saved,38.0,R
+3773593,La Liga,2020/2021,1,34,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,37.0,R
+3773585,La Liga,2020/2021,2,62,False,,Real Madrid,Sergio Ramos García,5201.0,Right Foot,Goal,37.4,R
+3773587,La Liga,2020/2021,2,55,False,,Getafe,Jaime Mata Arnaiz,11550.0,Right Foot,Goal,36.6,R
+3773377,La Liga,2020/2021,1,48,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Saved,37.6,R
+3773695,La Liga,2020/2021,2,56,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Saved,37.4,R
+3773369,La Liga,2020/2021,1,48,False,,Huesca,Rafael Mir Vicente,23812.0,Right Foot,Goal,42.3,L
+3773661,La Liga,2020/2021,2,68,False,,Getafe,Enes Ünal,6760.0,Right Foot,Goal,36.7,R
+3773661,La Liga,2020/2021,2,92,False,,Barcelona,Antoine Griezmann,5487.0,Left Foot,Goal,43.3,L
+3773415,La Liga,2020/2021,1,31,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,37.0,R
+3773415,La Liga,2020/2021,2,88,False,,Cádiz,Alejandro Fernández Iglesias,23967.0,Right Foot,Goal,37.0,R
+3773477,La Liga,2020/2021,1,32,False,,Barcelona,Antoine Griezmann,5487.0,Left Foot,Saved,37.9,R
+3773477,La Liga,2020/2021,2,60,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,43.3,L
+69222,La Liga,2008/2009,2,80,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Saved,37.9,R
+69225,La Liga,2008/2009,2,69,False,,Barcelona,Samuel Eto''o Fils,19298.0,Right Foot,Saved,43.4,L
+69211,La Liga,2008/2009,2,98,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,42.5,L
+69212,La Liga,2008/2009,1,5,False,,Barcelona,Samuel Eto''o Fils,19298.0,Right Foot,Goal,36.4,R
+69216,La Liga,2008/2009,1,31,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,37.3,R
+69209,La Liga,2008/2009,2,55,False,,Racing Santander,Nikola Žigić,26074.0,Right Foot,Goal,36.7,R
+69217,La Liga,2008/2009,2,77,False,,Villarreal,Matías Ariel Fernández Fernández,26192.0,Right Foot,Goal,36.0,R
+69195,La Liga,2008/2009,1,47,False,,Barcelona,Samuel Eto''o Fils,19298.0,Right Foot,Saved,37.4,R
+69185,La Liga,2008/2009,2,78,False,,Atlético Madrid,Diego Forlán Corazo,26199.0,Right Foot,Goal,36.7,R
+69215,La Liga,2008/2009,2,70,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,37.2,R
+69183,La Liga,2008/2009,2,86,False,,Barcelona,Samuel Eto''o Fils,19298.0,Right Foot,Goal,36.5,R
+2302764,Champions League,2004/2005,2,59,False,,Liverpool,Xabier Alonso Olano,20133.0,Right Foot,Saved,37.4,R
+2302764,Champions League,2004/2005,5,120,True,1.0,AC Milan,Claudio Santos,34385.0,Left Foot,Off T,36.4,R
+2302764,Champions League,2004/2005,5,120,True,2.0,Liverpool,Dietmar Hamann,18103.0,Right Foot,Goal,36.6,R
+2302764,Champions League,2004/2005,5,121,True,2.0,AC Milan,Andrea Pirlo,19849.0,Right Foot,Saved,37.7,R
+2302764,Champions League,2004/2005,5,122,True,3.0,Liverpool,Djibril Cissé,34384.0,Right Foot,Goal,42.3,L
+2302764,Champions League,2004/2005,5,123,True,3.0,AC Milan,Jon Dahl Tomasson,15526.0,Right Foot,Goal,37.9,R
+2302764,Champions League,2004/2005,5,124,True,4.0,Liverpool,John Arne Semundseth Riise,34386.0,Left Foot,Saved,37.0,R
+2302764,Champions League,2004/2005,5,125,True,4.0,AC Milan,Ricardo Izecson dos Santos Leite,26712.0,Right Foot,Goal,37.9,R
+2302764,Champions League,2004/2005,5,125,True,5.0,Liverpool,Vladimir Smicer,15280.0,Right Foot,Goal,42.2,L
+267368,La Liga,2013/2014,1,14,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,38.4,R
+267368,La Liga,2013/2014,2,85,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Saved,42.3,L
+70302,La Liga,2013/2014,1,35,False,,Rayo Vallecano,Roberto Trashorras Gayoso,26848.0,Right Foot,Saved,36.9,R
+70277,La Liga,2013/2014,1,41,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,37.1,R
+70306,La Liga,2013/2014,2,76,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,37.3,R
+266613,La Liga,2013/2014,2,53,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,43.8,L
+265857,La Liga,2013/2014,2,54,False,,Real Madrid,Cristiano Ronaldo dos Santos Aveiro,5207.0,Right Foot,Goal,36.4,R
+265857,La Liga,2013/2014,2,64,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,43.3,L
+265857,La Liga,2013/2014,2,83,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,43.7,L
+266883,La Liga,2013/2014,2,91,False,,Real Betis,Jorge Molina Vidal,6630.0,Right Foot,Goal,36.6,R
+18237,Champions League,2011/2012,3,94,False,,Bayern Munich,Arjen Robben,8218.0,Left Foot,Saved,42.0,L
+18237,Champions League,2011/2012,5,120,True,2.0,Bayern Munich,Philipp Lahm,19295.0,Right Foot,Goal,43.4,L
+18237,Champions League,2011/2012,5,120,True,1.0,Chelsea,Juan Manuel Mata García,3294.0,Left Foot,Saved,41.3,C
+18237,Champions League,2011/2012,5,121,True,3.0,Bayern Munich,Mario Gómez García,5565.0,Right Foot,Goal,43.2,L
+18237,Champions League,2011/2012,5,122,True,2.0,Chelsea,David Luiz Moreira Marinho,3956.0,Right Foot,Goal,43.6,L
+18237,Champions League,2011/2012,5,123,True,4.0,Bayern Munich,Manuel Neuer,5570.0,Right Foot,Goal,36.6,R
+18237,Champions League,2011/2012,5,123,True,3.0,Chelsea,Frank Lampard,20330.0,Right Foot,Goal,40.1,C
+18237,Champions League,2011/2012,5,124,True,5.0,Bayern Munich,Ivica Olić,19289.0,Left Foot,Saved,42.6,L
+18237,Champions League,2011/2012,5,125,True,4.0,Chelsea,Ashley Cole,12529.0,Left Foot,Goal,43.8,L
+18237,Champions League,2011/2012,5,126,True,6.0,Bayern Munich,Bastian Schweinsteiger,18414.0,Right Foot,Saved,43.2,L
+18237,Champions League,2011/2012,5,127,True,5.0,Chelsea,Didier Yves Drogba Tébily,20352.0,Right Foot,Goal,36.8,R
+3888720,FIFA World Cup,1974,1,1,False,,Netherlands,Johan Neeskens,39721.0,Right Foot,Goal,40.4,C
+3888720,FIFA World Cup,1974,1,25,False,,Germany,Paul Breitner,38610.0,Right Foot,Goal,36.9,R
+3825908,La Liga,2015/2016,2,56,False,,Eibar,Borja González Tomás,6566.0,Right Foot,Goal,37.6,R
+3825883,La Liga,2015/2016,1,45,False,,Málaga,Charles Días Barbosa de Oliveira,6707.0,Right Foot,Goal,36.9,R
+3825902,La Liga,2015/2016,2,59,False,,Levante UD,José Antonio García Rabasco,24149.0,Right Foot,Goal,36.9,R
+3825876,La Liga,2015/2016,2,72,False,,Real Betis,Rubén Castro Martín,6832.0,Right Foot,Goal,43.8,L
+3825777,La Liga,2015/2016,1,42,False,,Levante UD,Giuseppe Rossi,7141.0,Left Foot,Goal,36.6,R
+3825896,La Liga,2015/2016,1,34,False,,Granada,Youssef El-Arabi,27109.0,Right Foot,Goal,37.0,R
+3825896,La Liga,2015/2016,2,84,False,,Granada,Youssef El-Arabi,27109.0,Right Foot,Goal,43.8,L
+3825841,La Liga,2015/2016,2,55,False,,Getafe,Álvaro Vázquez García,24035.0,Right Foot,Goal,40.5,C
+3825840,La Liga,2015/2016,1,9,False,,Valencia,Francisco Alcácer García,6402.0,Right Foot,Saved,37.0,R
+3825823,La Liga,2015/2016,2,50,False,,Sevilla,Kevin Gameiro,6401.0,Right Foot,Goal,37.0,R
+3825905,La Liga,2015/2016,1,44,False,,Málaga,Duje Čop,8419.0,Right Foot,Goal,43.1,L
+3825822,La Liga,2015/2016,2,49,False,,Las Palmas,Jonathan Viera Ramos,10755.0,Right Foot,Goal,42.4,L
+3825820,La Liga,2015/2016,1,26,False,,Sevilla,Kevin Gameiro,6401.0,Right Foot,Saved,38.2,R
+3825820,La Liga,2015/2016,2,57,False,,Real Madrid,Cristiano Ronaldo dos Santos Aveiro,5207.0,Right Foot,Off T,40.5,C
+3825818,La Liga,2015/2016,1,12,False,,Las Palmas,Jonathan Viera Ramos,10755.0,Right Foot,Saved,37.6,R
+3825887,La Liga,2015/2016,2,53,False,,Granada,Youssef El-Arabi,27109.0,Right Foot,Goal,36.7,R
+3825757,La Liga,2015/2016,1,11,False,,Real Madrid,Cristiano Ronaldo dos Santos Aveiro,5207.0,Right Foot,Goal,36.8,R
+3825641,La Liga,2015/2016,1,41,False,,Athletic Club,Aritz Aduriz Zubeldia,6394.0,Right Foot,Saved,42.4,L
+3825803,La Liga,2015/2016,2,71,False,,Granada,Youssef El-Arabi,27109.0,Right Foot,Goal,42.7,L
+3825798,La Liga,2015/2016,1,33,False,,Real Madrid,Cristiano Ronaldo dos Santos Aveiro,5207.0,Right Foot,Goal,36.5,R
+3825796,La Liga,2015/2016,1,27,False,,Las Palmas,Jonathan Viera Ramos,10755.0,Right Foot,Goal,43.0,L
+3825795,La Liga,2015/2016,2,60,False,,Atlético Madrid,Antoine Griezmann,5487.0,Left Foot,Goal,43.3,L
+3825792,La Liga,2015/2016,1,23,False,,Granada,Youssef El-Arabi,27109.0,Right Foot,Goal,43.6,L
+3825785,La Liga,2015/2016,1,35,False,,Real Madrid,Cristiano Ronaldo dos Santos Aveiro,5207.0,Right Foot,Saved,42.4,L
+3825779,La Liga,2015/2016,2,83,False,,Eibar,Saúl Berjón Pérez,24070.0,Right Foot,Goal,37.9,R
+3825678,La Liga,2015/2016,2,81,False,,Real Madrid,Cristiano Ronaldo dos Santos Aveiro,5207.0,Right Foot,Goal,41.7,L
+3825638,La Liga,2015/2016,2,71,False,,Valencia,Francisco Alcácer García,6402.0,Right Foot,Goal,37.2,R
+3825595,La Liga,2015/2016,1,42,False,,Villarreal,Bruno Soriano Llido,22819.0,Left Foot,Goal,36.8,R
+3825572,La Liga,2015/2016,2,60,False,,Real Betis,Rubén Castro Martín,6832.0,Right Foot,Saved,42.4,L
+3825707,La Liga,2015/2016,2,79,False,,Las Palmas,Jonathan Viera Ramos,10755.0,Right Foot,Goal,38.5,C
+3825700,La Liga,2015/2016,1,29,False,,Real Madrid,Cristiano Ronaldo dos Santos Aveiro,5207.0,Right Foot,Goal,36.6,R
+3825698,La Liga,2015/2016,1,40,False,,RC Deportivo La Coruña,Lucas Pérez Martínez,6732.0,Left Foot,Goal,41.9,L
+3825694,La Liga,2015/2016,2,65,False,,Eibar,Saúl Berjón Pérez,24070.0,Right Foot,Saved,37.1,R
+3825692,La Liga,2015/2016,2,74,False,,Sevilla,Kevin Gameiro,6401.0,Right Foot,Goal,37.9,R
+3825675,La Liga,2015/2016,1,23,False,,Athletic Club,Aritz Aduriz Zubeldia,6394.0,Right Foot,Goal,40.2,C
+3825669,La Liga,2015/2016,2,72,False,,Rayo Vallecano,Roberto Trashorras Gayoso,26848.0,Right Foot,Saved,39.2,C
+3825668,La Liga,2015/2016,2,62,False,,Sporting Gijón,Jonathan Rodríguez Menéndez,6581.0,Left Foot,Saved,37.6,R
+3825667,La Liga,2015/2016,1,41,False,,Eibar,Daniel García Carrillo,6775.0,Right Foot,Saved,37.8,R
+3825662,La Liga,2015/2016,1,25,False,,Celta Vigo,Manuel Agudo Durán,6724.0,Right Foot,Saved,36.9,R
+3825660,La Liga,2015/2016,2,69,False,,Barcelona,Luis Alberto Suárez Díaz,5246.0,Right Foot,Goal,36.8,R
+3825623,La Liga,2015/2016,1,38,False,,Málaga,Sérgio Paulo Barbosa Valente,25859.0,Left Foot,Saved,42.4,L
+3825623,La Liga,2015/2016,2,87,False,,Valencia,Daniel Parejo Muñoz,6595.0,Right Foot,Goal,39.5,C
+3825601,La Liga,2015/2016,1,39,False,,Rayo Vallecano,Roberto Trashorras Gayoso,26848.0,Right Foot,Goal,37.3,R
+3825647,La Liga,2015/2016,2,63,False,,Valencia,Francisco Alcácer García,6402.0,Right Foot,Goal,37.0,R
+3825877,La Liga,2015/2016,1,44,False,,Athletic Club,Aritz Aduriz Zubeldia,6394.0,Right Foot,Post,36.0,R
+3825874,La Liga,2015/2016,2,49,False,,Sevilla,Éver Maximiliano David Banega,5504.0,Right Foot,Goal,38.0,R
+3825874,La Liga,2015/2016,2,59,False,,Sevilla,Kevin Gameiro,6401.0,Right Foot,Goal,37.3,R
+3825874,La Liga,2015/2016,2,80,False,,Sevilla,Yevhen Konoplyanka,8523.0,Right Foot,Goal,37.1,R
+3825870,La Liga,2015/2016,1,37,False,,Athletic Club,Aritz Aduriz Zubeldia,6394.0,Right Foot,Goal,43.7,L
+3825868,La Liga,2015/2016,1,15,False,,Celta Vigo,Iago Aspas Juncal,5217.0,Left Foot,Goal,41.9,L
+3825853,La Liga,2015/2016,2,85,False,,Granada,Youssef El-Arabi,27109.0,Right Foot,Goal,42.7,L
+3825653,La Liga,2015/2016,2,60,False,,Eibar,Saúl Berjón Pérez,24070.0,Right Foot,Goal,37.4,R
+3825650,La Liga,2015/2016,2,66,False,,Real Betis,Rubén Castro Martín,6832.0,Right Foot,Goal,38.8,C
+3825755,La Liga,2015/2016,2,49,False,,Sporting Gijón,Arnaldo Antonio Sanabria Ayala,6880.0,Right Foot,Goal,43.3,L
+3825754,La Liga,2015/2016,1,32,False,,Las Palmas,Jonathan Viera Ramos,10755.0,Right Foot,Goal,43.4,L
+3825753,La Liga,2015/2016,2,54,False,,Villarreal,Bruno Soriano Llido,22819.0,Left Foot,Goal,43.2,L
+3825747,La Liga,2015/2016,2,49,False,,Eibar,Borja González Tomás,6566.0,Right Foot,Goal,36.9,R
+3825734,La Liga,2015/2016,2,74,False,,Real Sociedad,Xabier Prieto Argarate,6690.0,Right Foot,Goal,39.8,C
+3825727,La Liga,2015/2016,2,73,False,,Eibar,Borja González Tomás,6566.0,Right Foot,Goal,39.3,C
+3825726,La Liga,2015/2016,2,58,False,,Sevilla,Kevin Gameiro,6401.0,Right Foot,Goal,37.5,R
+3825722,La Liga,2015/2016,2,57,False,,Getafe,Pedro León Sánchez Gil,6907.0,Right Foot,Post,36.0,R
+3825719,La Liga,2015/2016,1,16,False,,Athletic Club,Aritz Aduriz Zubeldia,6394.0,Right Foot,Goal,36.6,R
+3825721,La Liga,2015/2016,2,94,False,,Villarreal,Bruno Soriano Llido,22819.0,Left Foot,Goal,37.8,R
+3825718,La Liga,2015/2016,1,45,False,,Valencia,Daniel Parejo Muñoz,6595.0,Right Foot,Goal,43.4,L
+3825715,La Liga,2015/2016,2,65,False,,Málaga,Nordin Amrabat,3302.0,Right Foot,Saved,42.0,L
+3825710,La Liga,2015/2016,1,23,False,,Real Madrid,Cristiano Ronaldo dos Santos Aveiro,5207.0,Right Foot,Off T,41.5,C
+3825710,La Liga,2015/2016,1,41,False,,Real Madrid,Cristiano Ronaldo dos Santos Aveiro,5207.0,Right Foot,Goal,43.8,L
+3825634,La Liga,2015/2016,1,39,False,,Real Betis,Rubén Castro Martín,6832.0,Right Foot,Goal,37.1,R
+3825633,La Liga,2015/2016,1,35,False,,Rayo Vallecano,Roberto Trashorras Gayoso,26848.0,Right Foot,Goal,36.5,R
+3825633,La Liga,2015/2016,2,92,False,,Espanyol,Jorge Franco Alviz,6624.0,Right Foot,Saved,42.7,L
+3825627,La Liga,2015/2016,1,21,False,,Barcelona,Neymar da Silva Santos Junior,4320.0,Right Foot,Goal,37.5,R
+3825627,La Liga,2015/2016,1,31,False,,Barcelona,Neymar da Silva Santos Junior,4320.0,Right Foot,Goal,42.6,L
+3825621,La Liga,2015/2016,1,21,False,,Atlético Madrid,Antoine Griezmann,5487.0,Left Foot,Saved,41.7,L
+3825617,La Liga,2015/2016,2,73,False,,Barcelona,Neymar da Silva Santos Junior,4320.0,Right Foot,Goal,36.9,R
+3825615,La Liga,2015/2016,1,29,False,,Espanyol,Felipe Salvador Caicedo Corozo,7781.0,Left Foot,Saved,42.6,L
+3825592,La Liga,2015/2016,1,43,False,,Espanyol,Gerard Moreno Balaguero,6766.0,Left Foot,Goal,43.2,L
+3825585,La Liga,2015/2016,1,12,False,,Celta Vigo,Fabián Ariel Orellana Valenzuela,7105.0,Right Foot,Goal,43.2,L
+3825581,La Liga,2015/2016,1,16,False,,Real Madrid,Cristiano Ronaldo dos Santos Aveiro,5207.0,Right Foot,Goal,43.3,L
+3825578,La Liga,2015/2016,1,33,False,,Eibar,Saúl Berjón Pérez,24070.0,Right Foot,Goal,40.1,C
+3825577,La Liga,2015/2016,1,25,False,,Granada,Youssef El-Arabi,27109.0,Right Foot,Goal,43.5,L
+3825574,La Liga,2015/2016,1,10,False,,Celta Vigo,Manuel Agudo Durán,6724.0,Right Foot,Goal,38.3,R
+266498,La Liga,2015/2016,1,10,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Saved,42.3,L
+266653,La Liga,2015/2016,2,68,False,,Barcelona,Luis Alberto Suárez Díaz,5246.0,Right Foot,Saved,38.8,C
+265944,La Liga,2015/2016,2,73,False,,Barcelona,Luis Alberto Suárez Díaz,5246.0,Right Foot,Goal,43.2,L
+265944,La Liga,2015/2016,2,76,False,,Barcelona,Luis Alberto Suárez Díaz,5246.0,Right Foot,Goal,39.3,C
+265944,La Liga,2015/2016,2,85,False,,Barcelona,Neymar da Silva Santos Junior,4320.0,Right Foot,Goal,38.6,C
+267611,La Liga,2015/2016,2,66,False,,Barcelona,Neymar da Silva Santos Junior,4320.0,Right Foot,Off T,40.2,C
+266236,La Liga,2015/2016,1,30,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Saved,36.8,R
+266815,La Liga,2015/2016,2,61,False,,Barcelona,Luis Alberto Suárez Díaz,5246.0,Right Foot,Saved,37.1,R
+266106,La Liga,2015/2016,1,40,False,,Barcelona,Neymar da Silva Santos Junior,4320.0,Right Foot,Goal,37.5,R
+266149,La Liga,2015/2016,1,6,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,43.7,L
+266056,La Liga,2015/2016,2,75,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,40.1,C
+267327,La Liga,2015/2016,1,28,False,,Barcelona,Neymar da Silva Santos Junior,4320.0,Right Foot,Post,42.5,L
+266490,La Liga,2015/2016,2,60,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,41.9,L
+266490,La Liga,2015/2016,2,75,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Off T,41.1,C
+266254,La Liga,2015/2016,1,38,False,,Celta Vigo,John Guidetti,6038.0,Right Foot,Goal,37.3,R
+266254,La Liga,2015/2016,2,80,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Wayward,43.2,L
+3890563,1. Bundesliga,2015/2016,2,68,False,,Ingolstadt,Moritz Hartmann,40464.0,Right Foot,Goal,36.9,R
+3890534,1. Bundesliga,2015/2016,1,4,False,,Schalke 04,Klaas-Jan Huntelaar,8060.0,Right Foot,Saved,37.9,R
+3890477,1. Bundesliga,2015/2016,2,92,False,,Bayer Leverkusen,Hakan Çalhanoğlu,7039.0,Right Foot,Goal,42.8,L
+3890472,1. Bundesliga,2015/2016,2,64,False,,Werder Bremen,Claudio Miguel Pizarro Bossio,11132.0,Right Foot,Goal,43.6,L
+3890463,1. Bundesliga,2015/2016,2,57,False,,FSV Mainz 05,Yunus Mallı,8679.0,Right Foot,Goal,36.5,R
+3890427,1. Bundesliga,2015/2016,2,62,False,,Bayer Leverkusen,Javier Hernández Balcázar,3058.0,Right Foot,Goal,43.4,L
+3890330,1. Bundesliga,2015/2016,2,70,False,,Bayer Leverkusen,Hakan Çalhanoğlu,7039.0,Right Foot,Off T,40.1,C
+3890301,1. Bundesliga,2015/2016,2,73,False,,Borussia Dortmund,Pierre-Emerick Aubameyang,3712.0,Right Foot,Goal,36.8,R
+3890278,1. Bundesliga,2015/2016,2,59,False,,Bayern Munich,Thomas Müller,5562.0,Right Foot,Goal,40.3,C
+3890278,1. Bundesliga,2015/2016,2,70,False,,Bayern Munich,Arjen Robben,8218.0,Left Foot,Goal,36.7,R
+69151,La Liga,2007/2008,2,71,False,,Levante UD,Emilio José Viqueira Moure,26399.0,Right Foot,Goal,43.5,L
+69169,La Liga,2007/2008,1,34,False,,Barcelona,Ronaldo de Assis Moreira,25879.0,Right Foot,Goal,36.4,R
+68360,La Liga,2007/2008,1,40,False,,Levante UD,Rahamat Riga Mustapha,26181.0,Right Foot,Goal,36.8,R
+69186,La Liga,2007/2008,2,80,False,,Real Murcia CF,Iván Daniel Alonso Vallejo,26243.0,Left Foot,Goal,41.5,C
+68365,La Liga,2007/2008,2,61,False,,Atlético Madrid,Diego Forlán Corazo,26199.0,Right Foot,Goal,41.8,L
+68364,La Liga,2007/2008,1,12,False,,Villarreal,Marcos Antonio Senna da Silva,20135.0,Right Foot,Goal,41.8,L
+68364,La Liga,2007/2008,1,34,False,,Villarreal,Marcos Antonio Senna da Silva,20135.0,Right Foot,Goal,40.2,C
+69170,La Liga,2007/2008,1,40,False,,Barcelona,Ronaldo de Assis Moreira,25879.0,Right Foot,Goal,43.5,L
+69158,La Liga,2007/2008,2,80,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,41.8,L
+69148,La Liga,2007/2008,2,79,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,43.3,L
+69184,La Liga,2007/2008,2,81,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,37.4,R
+69182,La Liga,2007/2008,1,42,False,,Real Zaragoza,Diego Alberto Milito,19294.0,Right Foot,Off T,39.0,C
+69182,La Liga,2007/2008,2,82,False,,Barcelona,Ronaldo de Assis Moreira,25879.0,Right Foot,Goal,43.6,L
+68361,La Liga,2007/2008,2,77,False,,Real Madrid,Ruud van Nistelrooy,19729.0,Right Foot,Goal,43.6,L
+69141,La Liga,2007/2008,1,5,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,41.8,L
+18243,Champions League,2015/2016,2,47,False,,Atlético Madrid,Antoine Griezmann,5487.0,Left Foot,Post,40.3,C
+18243,Champions League,2015/2016,5,120,True,1.0,Real Madrid,Lucas Vázquez Iglesias,5200.0,Right Foot,Goal,42.8,L
+18243,Champions League,2015/2016,5,120,True,2.0,Atlético Madrid,Antoine Griezmann,5487.0,Left Foot,Goal,38.0,R
+18243,Champions League,2015/2016,5,121,True,2.0,Real Madrid,Marcelo Vieira da Silva Júnior,5552.0,Left Foot,Goal,43.6,L
+18243,Champions League,2015/2016,5,121,True,3.0,Atlético Madrid,Gabriel Fernández Arenas,6384.0,Right Foot,Goal,36.8,R
+18243,Champions League,2015/2016,5,122,True,3.0,Real Madrid,Gareth Frank Bale,6399.0,Left Foot,Goal,43.6,L
+18243,Champions League,2015/2016,5,123,True,4.0,Atlético Madrid,Saúl Ñíguez Esclapez,6381.0,Left Foot,Goal,36.8,R
+18243,Champions League,2015/2016,5,124,True,4.0,Real Madrid,Sergio Ramos García,5201.0,Right Foot,Goal,43.4,L
+18243,Champions League,2015/2016,5,124,True,5.0,Atlético Madrid,Juan Francisco Torres Belén,6375.0,Right Foot,Post,36.0,R
+18243,Champions League,2015/2016,5,125,True,5.0,Real Madrid,Cristiano Ronaldo dos Santos Aveiro,5207.0,Right Foot,Goal,42.6,L
+3813314,Indian Super league,2021/2022,1,26,False,,Mohun Bagan Super Giant,Roy Krishna,163344.0,Right Foot,Goal,41.8,L
+3827767,Indian Super league,2021/2022,5,120,True,1.0,Kerala Blasters,Marko Lešković,20837.0,Right Foot,Saved,38.1,R
+3827767,Indian Super league,2021/2022,5,121,True,1.0,Hyderabad,João Victor de Albuquerque Bruno,26675.0,Right Foot,Goal,37.4,R
+3827767,Indian Super league,2021/2022,5,124,True,2.0,Kerala Blasters,Nishu Kumar Tashni,127056.0,Right Foot,Saved,37.8,R
+3827767,Indian Super league,2021/2022,5,124,True,2.0,Hyderabad,Javier Siverio Toro,41858.0,Right Foot,Off T,38.1,R
+3827767,Indian Super league,2021/2022,5,125,True,3.0,Kerala Blasters,Ayush Adhikari,163358.0,Right Foot,Goal,43.4,L
+3827767,Indian Super league,2021/2022,5,126,True,3.0,Hyderabad,Khassa Camara,32394.0,Right Foot,Goal,42.9,L
+3827767,Indian Super league,2021/2022,5,128,True,4.0,Kerala Blasters,Jeakson Singh Thaunaojam,163355.0,Right Foot,Saved,43.2,L
+3827767,Indian Super league,2021/2022,5,128,True,4.0,Hyderabad,Halicharan Narzary,164489.0,Left Foot,Goal,38.8,C
+3817870,Indian Super league,2021/2022,1,24,False,,Kerala Blasters,Jorge Rolando Pereyra Díaz,28251.0,Right Foot,Goal,36.7,R
+3817870,Indian Super league,2021/2022,2,62,False,,Goa,Airam López Cabrera,13607.0,Left Foot,Goal,43.7,L
+3817866,Indian Super league,2021/2022,1,46,False,,Kerala Blasters,Álvaro Vázquez García,24035.0,Right Foot,Goal,38.0,R
+3817866,Indian Super league,2021/2022,2,70,False,,Mumbai City,Diego Maurício Machado de Brito,192018.0,Right Foot,Goal,36.8,R
+3817872,Indian Super league,2021/2022,2,48,False,,Bengaluru,Cleiton Augusto Oliveira Silva,162209.0,Right Foot,Goal,36.5,R
+3817901,Indian Super league,2021/2022,2,70,False,,Mumbai City,Igor Angulo Albóniga,8038.0,Left Foot,Saved,40.6,C
+3817901,Indian Super league,2021/2022,2,85,False,,Mumbai City,Diego Maurício Machado de Brito,192018.0,Right Foot,Goal,40.1,C
+3817901,Indian Super league,2021/2022,2,93,False,,Jamshedpur,Greg Stewart,13322.0,Left Foot,Goal,43.4,L
+3817881,Indian Super league,2021/2022,1,44,False,,Jamshedpur,Greg Stewart,13322.0,Left Foot,Goal,43.1,L
+3817881,Indian Super league,2021/2022,2,47,False,,Jamshedpur,Greg Stewart,13322.0,Left Foot,Goal,40.5,C
+3817894,Indian Super league,2021/2022,2,60,False,,Odisha,Jonathas Cristian de Jesus,8584.0,Right Foot,Goal,37.1,R
+3817888,Indian Super league,2021/2022,2,65,False,,Mohun Bagan Super Giant,David Joel Williams,163345.0,Right Foot,Off T,38.0,R
+3817868,Indian Super league,2021/2022,1,11,False,,Bengaluru,Iman Basafa,162205.0,Right Foot,Goal,37.1,R
+3817867,Indian Super league,2021/2022,1,29,False,,Mumbai City,Ahmed Jahouh,159771.0,Right Foot,Goal,37.0,R
+3817898,Indian Super league,2021/2022,1,17,False,,Goa,Airam López Cabrera,13607.0,Left Foot,Saved,38.4,R
+3817893,Indian Super league,2021/2022,2,54,False,,East Bengal,Antonio Perošević,161111.0,Left Foot,Goal,36.6,R
+3817892,Indian Super league,2021/2022,1,7,False,,ATK Mohun Bagan,Joni Ensio Kauko,24303.0,Right Foot,Goal,43.2,L
+3817892,Indian Super league,2021/2022,1,23,False,,Odisha,Francisco Javier Hernández González,8150.0,Left Foot,Saved,42.6,L
+3817878,Indian Super league,2021/2022,2,84,False,,East Bengal,Franjo Prce,32945.0,Left Foot,Saved,37.4,R
+3813283,Indian Super league,2021/2022,1,38,False,,Bengaluru,Cleiton Augusto Oliveira Silva,162209.0,Right Foot,Goal,43.4,L
+3813295,Indian Super league,2021/2022,2,85,False,,Hyderabad,João Victor de Albuquerque Bruno,26675.0,Right Foot,Goal,36.7,R
+3813282,Indian Super league,2021/2022,2,50,False,,Kerala Blasters,Jorge Rolando Pereyra Díaz,28251.0,Right Foot,Goal,43.7,L
+3813287,Indian Super league,2021/2022,1,17,False,,Bengaluru,Cleiton Augusto Oliveira Silva,162209.0,Right Foot,Goal,43.2,L
+3813287,Indian Super league,2021/2022,2,57,False,,ATK Mohun Bagan,Roy Krishna,163344.0,Right Foot,Goal,42.6,L
+3813270,Indian Super league,2021/2022,1,32,False,,Mumbai City,Igor Angulo Albóniga,8038.0,Left Foot,Goal,43.4,L
+3813279,Indian Super league,2021/2022,2,84,False,,Chennaiyin,Łukasz Gikiewicz,164476.0,Right Foot,Saved,42.1,L
+3813274,Indian Super league,2021/2022,1,8,False,,Mumbai City,Igor Angulo Albóniga,8038.0,Left Foot,Goal,43.0,L
+3813274,Indian Super league,2021/2022,1,43,False,,Bengaluru,Sunil Chhetri,124748.0,Right Foot,Saved,36.8,R
+3813317,Indian Super league,2021/2022,2,90,False,,East Bengal,Daniel Chima Chukwu,161091.0,Right Foot,Goal,36.4,R
+3813309,Indian Super league,2021/2022,2,65,False,,Chennaiyin,Vladimir Koman Jr.,51364.0,Right Foot,Goal,43.2,L
+3813289,Indian Super league,2021/2022,2,61,False,,Bengaluru,Sunil Chhetri,124748.0,Right Foot,Saved,36.9,R
+3813277,Indian Super league,2021/2022,1,12,False,,Hyderabad,João Victor de Albuquerque Bruno,26675.0,Right Foot,Goal,36.8,R
+3813267,Indian Super league,2021/2022,1,31,False,,Goa,Jorge Ortiz Mendoza,159764.0,Right Foot,Goal,43.1,L
+3838017,Ligue 1,2022/2023,1,20,False,,Paris Saint-Germain,Kylian Mbappé Lottin,3009.0,Right Foot,Goal,42.7,L
+3838017,Ligue 1,2022/2023,1,36,False,,Clermont Foot,Grejohn Kyei,7367.0,Right Foot,Off T,34.6,R
+3837928,Ligue 1,2022/2023,1,38,False,,Lyon,Alexandre Lacazette,3451.0,Right Foot,Post,36.0,R
+3837876,Ligue 1,2022/2023,2,57,False,,Lille,Jonathan David,23640.0,Right Foot,Goal,43.5,L
+3837680,Ligue 1,2022/2023,2,69,False,,Paris Saint-Germain,Neymar da Silva Santos Junior,4320.0,Right Foot,Goal,36.9,R
+3837659,Ligue 1,2022/2023,1,23,False,,Paris Saint-Germain,Kylian Mbappé Lottin,3009.0,Right Foot,Saved,43.2,L
+3837659,Ligue 1,2022/2023,1,42,False,,Paris Saint-Germain,Neymar da Silva Santos Junior,4320.0,Right Foot,Goal,37.3,R
+3837947,Ligue 1,2022/2023,2,59,False,,Lens,Przemysław Frankowski,7979.0,Right Foot,Goal,36.8,R
+3837844,Ligue 1,2022/2023,1,9,False,,Paris Saint-Germain,Kylian Mbappé Lottin,3009.0,Right Foot,Saved to Post,42.1,L
+3837771,Ligue 1,2022/2023,2,76,False,,Paris Saint-Germain,Kylian Mbappé Lottin,3009.0,Right Foot,Goal,36.7,R
+3837706,Ligue 1,2022/2023,2,69,False,,Stade Brestois,Islam Slimani,3811.0,Right Foot,Saved,42.2,L
+3887188,UEFA Europa League,1988/1989,2,68,False,,Napoli,Diego Armando Maradona,38641.0,Left Foot,Goal,37.4,R
+3750245,UEFA Europa League,1988/1989,1,9,False,,Napoli,Diego Armando Maradona,38641.0,Left Foot,Goal,43.3,L
+3939980,Copa America,2024,1,48,False,,Ecuador,Ray Kendry Páez Andrade,384888.0,Left Foot,Goal,43.2,L
+3939986,Copa America,2024,2,71,False,,Argentina,Leandro Daniel Paredes,16308.0,Right Foot,Post,44.0,L
+3939979,Copa America,2024,2,56,False,,Venezuela,José Salomón Rondón Giménez,4041.0,Right Foot,Goal,37.1,R
+3939979,Copa America,2024,2,86,False,,Mexico,Orbelín Pineda Alvarado,26280.0,Right Foot,Saved,37.1,R
+3939983,Copa America,2024,1,30,False,,Brazil,Lucas Tolentino Coelho de Lima,22600.0,Left Foot,Off T,45.0,L
+3939983,Copa America,2024,2,64,False,,Brazil,Lucas Tolentino Coelho de Lima,22600.0,Left Foot,Goal,43.4,L
+3942416,Copa America,2024,1,14,False,,Colombia,James David Rodríguez Rubio,5695.0,Left Foot,Goal,42.8,L
+3942416,Copa America,2024,2,93,False,,Colombia,Miguel Ángel Borja Hernández,6333.0,Right Foot,Goal,43.0,L
+3943076,Copa America,2024,5,120,True,1.0,Canada,Jonathan David,23640.0,Right Foot,Goal,37.0,R
+3943076,Copa America,2024,5,120,True,1.0,Uruguay,Federico Santiago Valverde Dipetta,6773.0,Right Foot,Goal,36.6,R
+3943076,Copa America,2024,5,122,True,2.0,Canada,Moise Bombito,383250.0,Right Foot,Goal,42.1,L
+3943076,Copa America,2024,5,123,True,2.0,Uruguay,Rodrigo Bentancur Colmán,5260.0,Right Foot,Goal,36.5,R
+3943076,Copa America,2024,5,124,True,3.0,Canada,Ismael Koné,133229.0,Right Foot,Saved,37.3,R
+3943076,Copa America,2024,5,124,True,3.0,Uruguay,Giorgian Daniel De Arrascaeta Benedetti,5258.0,Right Foot,Goal,40.7,C
+3943076,Copa America,2024,5,125,True,4.0,Canada,Mathieu Choiniere,18639.0,Right Foot,Goal,36.9,R
+3943076,Copa America,2024,5,126,True,4.0,Uruguay,Luis Alberto Suárez Díaz,5246.0,Right Foot,Goal,43.6,L
+3943076,Copa America,2024,5,127,True,5.0,Canada,Alphonso Davies,12365.0,Left Foot,Post,40.3,C
+3942415,Copa America,2024,5,120,True,1.0,Uruguay,Federico Santiago Valverde Dipetta,6773.0,Right Foot,Goal,36.8,R
+3942415,Copa America,2024,5,121,True,1.0,Brazil,Éder Gabriel Militão,13620.0,Right Foot,Saved,42.4,L
+3942415,Copa America,2024,5,122,True,2.0,Uruguay,Rodrigo Bentancur Colmán,5260.0,Right Foot,Goal,43.3,L
+3942415,Copa America,2024,5,123,True,2.0,Brazil,Andreas Hoelgebaum Pereira,6846.0,Right Foot,Goal,36.5,R
+3942415,Copa America,2024,5,124,True,3.0,Uruguay,Giorgian Daniel De Arrascaeta Benedetti,5258.0,Right Foot,Goal,38.2,R
+3942415,Copa America,2024,5,125,True,3.0,Brazil,Douglas Luiz Soares de Paulo,6574.0,Right Foot,Post,36.1,R
+3942415,Copa America,2024,5,125,True,4.0,Uruguay,José María Giménez de Vargas,5259.0,Right Foot,Saved,42.5,L
+3942415,Copa America,2024,5,126,True,4.0,Brazil,Gabriel Teodoro Martinelli Silva,29976.0,Right Foot,Goal,42.2,L
+3942415,Copa America,2024,5,127,True,5.0,Uruguay,Manuel Ugarte Ribeiro,36659.0,Right Foot,Goal,42.0,L
+3942229,Copa America,2024,5,120,True,1.0,Venezuela,José Salomón Rondón Giménez,4041.0,Right Foot,Goal,42.7,L
+3942229,Copa America,2024,5,120,True,1.0,Canada,Jonathan David,23640.0,Right Foot,Goal,43.4,L
+3942229,Copa America,2024,5,121,True,2.0,Venezuela,Yangel Clemente Herrera Ravelo,16249.0,Right Foot,Post,36.1,R
+3942229,Copa America,2024,5,122,True,2.0,Canada,Liam Millar,23363.0,Right Foot,Off T,42.5,L
+3942229,Copa America,2024,5,122,True,3.0,Venezuela,Tomás Eduardo Rincón Hernández,7475.0,Right Foot,Goal,38.9,C
+3942229,Copa America,2024,5,124,True,3.0,Canada,Moise Bombito,383250.0,Right Foot,Goal,42.6,L
+3942229,Copa America,2024,5,125,True,4.0,Venezuela,Jefferson David Savarino Quintero,13025.0,Right Foot,Saved to Post,37.5,R
+3942229,Copa America,2024,5,125,True,4.0,Canada,Stephen Antunes Eustáquio,11187.0,Right Foot,Saved,42.1,L
+3942229,Copa America,2024,5,126,True,5.0,Venezuela,Jhonder Leonel Cádiz Fernández,11162.0,Right Foot,Goal,42.5,L
 3942229,Copa America,2024,5,127,True,5.0,Canada,Alphonso Davies,12365.0,Left Foot,Goal,42.0,L
 3942229,Copa America,2024,5,128,True,6.0,Venezuela,Wilker José Ángel Romero,47822.0,Right Foot,Saved,42.6,L
 3942229,Copa America,2024,5,129,True,6.0,Canada,Ismael Koné,133229.0,Right Foot,Goal,38.1,R
