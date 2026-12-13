@@ -111,6 +111,7 @@ export function renderPage(url, { source, records, seasons, refreshedAt }) {
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="${escape(definition.description)}">
   <title>${escape(definition.title)}</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/style.css">
 </head>
 <body>
