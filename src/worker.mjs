@@ -3,7 +3,7 @@ import { renderPage } from "./page.mjs";
 import { withInitialSchema } from "./database.mjs";
 
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     const url = new URL(request.url);
     if (url.pathname !== "/") return new Response("Not found", { status: 404 });
     if (request.method !== "GET" && request.method !== "HEAD") {
@@ -14,6 +14,11 @@ export default {
       const { results: seasons } = await withInitialSchema(env.DB, () => env.DB.prepare(
         "SELECT season FROM penalty_snapshots ORDER BY season DESC",
       ).all());
+      if (seasons.length === 0 && env.SOCCERSTATSAPI) {
+        ctx.waitUntil(refreshPenalties(env, new Date()).catch((error) => {
+          console.error("Initial penalty import failed", error.message);
+        }));
+      }
       const selected = Number(url.searchParams.get("season"));
       const season = seasons.find((entry) => entry.season === selected)?.season ?? seasons[0]?.season;
       const snapshot = season === undefined ? null : await env.DB.prepare(
