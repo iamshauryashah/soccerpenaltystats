@@ -23,7 +23,7 @@ export async function refreshPenalties(env, date) {
     INSERT INTO monthly_imports (month, attempts, last_attempt_day) VALUES (?, 1, ?)
     ON CONFLICT (month) DO UPDATE
     SET attempts = attempts + 1, last_attempt_day = excluded.last_attempt_day
-    WHERE completed = 0 AND attempts < 2 AND last_attempt_day < excluded.last_attempt_day
+    WHERE completed = 0 AND attempts < 2
   `).bind(month, day).run());
   if (!reservation.meta.changes) return;
 
