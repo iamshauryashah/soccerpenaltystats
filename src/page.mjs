@@ -23,9 +23,10 @@ const sourceDefinitions = {
       ["match_id", "Match ID"], ["competition", "Competition"], ["season", "Season"],
       ["period", "Period"], ["minute", "Minute"], ["is_shootout", "Shootout"],
       ["shootout_kick_order", "Shootout order"], ["team", "Club"], ["kicker", "Kicker"],
-      ["body_part", "Body part"], ["outcome", "Outcome"], ["end_y", "End Y"], ["direction", "Direction"],
+      ["body_part", "Body part"], ["outcome", "Outcome"],
+      ["end_x", "End X"], ["end_y", "End Y"], ["end_z", "End Z"], ["direction", "Direction"],
     ],
-    notes: "StatsBomb-derived records include the kick endpoint across the goal and direction labels. Goalkeeper dive direction is not recorded.",
+    notes: "StatsBomb-derived records include the shot endpoint coordinates. End Z is the height coordinate when present. Goalkeeper dive direction is not recorded.",
   },
 };
 const pageSize = 25;
