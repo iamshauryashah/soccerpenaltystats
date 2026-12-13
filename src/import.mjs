@@ -13,7 +13,7 @@ async function requestData(endpoint, parameters, key) {
 }
 
 export async function refreshPenalties(env, date) {
-  if (!env.STRIKERAPI_API_KEY) return;
+  if (!env.SOCCERSTATSAPI) return;
 
   const day = date.toISOString().slice(0, 10);
   const month = day.slice(0, 7);
@@ -25,7 +25,7 @@ export async function refreshPenalties(env, date) {
   `).bind(month, day).run();
   if (!reservation.meta.changes) return;
 
-  const key = env.STRIKERAPI_API_KEY;
+  const key = env.SOCCERSTATSAPI;
   const league = await requestData("list_teams", {}, key);
   const season = Number(league?.season);
   const teams = league?.teams;
