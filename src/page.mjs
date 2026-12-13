@@ -25,8 +25,9 @@ const sourceDefinitions = {
       ["shootout_kick_order", "Shootout order"], ["team", "Club"], ["kicker", "Kicker"],
       ["body_part", "Body part"], ["outcome", "Outcome"],
       ["end_x", "End X"], ["end_y", "End Y"], ["end_z", "End Z"], ["direction", "Direction"],
+      ["keeper_dive", "Keeper dive"],
     ],
-    notes: "StatsBomb-derived records include the shot endpoint coordinates. End Z is the height coordinate when present. Goalkeeper dive direction is not recorded.",
+    notes: "StatsBomb-derived records include the shot endpoint coordinates. End Z is the height coordinate when present. Keeper dive is marked Not recorded because StatsBomb does not provide that field.",
   },
 };
 const pageSize = 25;

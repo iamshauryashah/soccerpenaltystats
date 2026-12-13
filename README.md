@@ -26,6 +26,6 @@ Data is provided by [StrikerAPI](https://strikerapi.com/data/premier-league-shot
 
 ## Included StatsBomb-derived dataset
 
-`data/StatsBombPenalties.csv` is a local copy of the 1,032-record StatsBomb-derived penalty corpus from the [penalty-prediction project](https://github.com/SamiAGOURRAM/penalty-prediction). It includes competition, season, match, minute, shootout status and order, club, kicker, body part, outcome, end-of-goal x/y coordinates, optional endpoint height, and direction. The website keeps it separate from the World Cup dataset because the two sources do not share universal kick identifiers and use different fields. The public source notes that goalkeeper dive direction is not recorded in this corpus.
+`data/StatsBombPenalties.csv` is a local copy of the 1,032-record StatsBomb-derived penalty corpus from the [penalty-prediction project](https://github.com/SamiAGOURRAM/penalty-prediction). It includes competition, season, match, minute, shootout status and order, club, kicker, body part, outcome, end-of-goal x/y coordinates, optional endpoint height, direction, and a clearly labeled `keeper_dive` field set to `Not recorded`. The website keeps it separate from the World Cup dataset because the two sources do not share universal kick identifiers and use different fields. The public source notes that goalkeeper dive direction is not recorded in this corpus.
 
 The site dataset selector shows the two sources independently. The CSV is also copied to `public/data/StatsBombPenalties.csv` so the Worker can display it without making an API request.
