@@ -1,0 +1,78 @@
+:root {
+  color-scheme: dark;
+  font-family: system-ui, sans-serif;
+  color: #f0f6f2;
+  background: #101814;
+  --panel: #18231d;
+  --line: #35483c;
+  --muted: #b5c6ba;
+  --accent: #acf59c;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { width: min(95%, 90rem); margin: 0 auto; padding: clamp(1.5rem, 5vw, 4rem) 0; }
+header { margin-bottom: 1.75rem; }
+h1 {
+  margin: 0 0 .6rem;
+  font-size: clamp(2rem, 5vw, 3.9rem);
+  letter-spacing: -.055em;
+  line-height: 1.04;
+}
+p { margin: 0; color: var(--muted); }
+a { color: var(--accent); text-underline-offset: .25em; }
+.separator { margin: 0 .4rem; }
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: .8rem;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-bottom: 0;
+  border-radius: .7rem .7rem 0 0;
+  background: var(--panel);
+}
+
+label {
+  display: grid;
+  flex: 1 1 8rem;
+  gap: .35rem;
+  color: var(--muted);
+  font-size: .85rem;
+  font-weight: 600;
+}
+
+input, select, button {
+  min-width: 0;
+  min-height: 2.6rem;
+  border-radius: .4rem;
+  border: 1px solid var(--line);
+  padding: .4rem .65rem;
+  background: #101814;
+  color: inherit;
+  font: inherit;
+}
+
+button {
+  background: var(--accent);
+  color: #122318;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.table-scroll { overflow: auto; border: 1px solid var(--line); }
+table { width: 100%; border-collapse: collapse; text-align: left; font-size: .9rem; }
+th, td { padding: .7rem .75rem; white-space: nowrap; border-bottom: 1px solid var(--line); }
+th { background: #223129; }
+th a { color: inherit; }
+th[aria-sort] a { color: var(--accent); }
+td { font-variant-numeric: tabular-nums; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:nth-child(even) { background: var(--panel); }
+tbody tr:hover { background: #26372d; }
+.pager { display: flex; align-items: center; gap: 1rem; margin: .9rem 0; color: var(--muted); }
+.empty { padding: 1.2rem; border: 1px solid var(--line); background: var(--panel); }
+.notes { margin-top: .8rem; font-size: .85rem; }

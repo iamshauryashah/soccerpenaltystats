@@ -1,0 +1,13 @@
+name = "soccerpenaltystats"
+main = "src/worker.mjs"
+compatibility_date = "2026-12-12"
+
+[assets]
+directory = "./public"
+
+[triggers]
+crons = ["0 14 * * *"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "soccerpenaltystats"
