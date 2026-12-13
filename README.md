@@ -19,3 +19,7 @@ Each import fetches the latest Premier League season reported by StrikerAPI, wit
 Apply the schema with `npx wrangler d1 migrations apply DB --local`, then run `npx wrangler dev`. The page starts empty. For a real local import, put the key in the ignored `.dev.vars` file as `SOCCERSTATSAPI=your_key` and trigger the configured schedule from Wrangler Local Explorer. This uses real API credits.
 
 Data is provided by [StrikerAPI](https://strikerapi.com/data/premier-league-shot-data). See its [usage rights](https://strikerapi.com/docs/usage-rights).
+
+## Included World Cup dataset
+
+`data/WorldCupShootouts.csv` is a local copy of the World Cup shootout dataset from 1982 through 2022. It contains 354 kick records across 35 shootouts, including the source's zone, foot, goalkeeper direction, target, goal, kick number, and elimination fields. The copy was retrieved from the creator's [GitHub repository](https://github.com/LuigiBizarro/world-cup-penalty-shootouts-82-22), which identifies the original [Kaggle dataset](https://www.kaggle.com/datasets/luigibizarro/world-cup-penalty-shootouts-1982-2022). The Kaggle listing currently shows the license as unknown, so the source and attribution are retained here and the file is presented as source data without modification.
