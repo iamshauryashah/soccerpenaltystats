@@ -2,15 +2,70 @@ import { refreshPenalties } from "./import.mjs";
 import { renderPage } from "./page.mjs";
 import { withInitialSchema } from "./database.mjs";
 
+function parseCsv(text) {
+  const rows = [];
+  let row = [];
+  let field = "";
+  let quoted = false;
+  for (let index = 0; index < text.length; index += 1) {
+    const character = text[index];
+    if (character === '"') {
+      if (quoted && text[index + 1] === '"') {
+        field += '"';
+        index += 1;
+      } else {
+        quoted = !quoted;
+      }
+    } else if (character === "," && !quoted) {
+      row.push(field);
+      field = "";
+    } else if ((character === "\n" || character === "\r") && !quoted) {
+      if (character === "\r" && text[index + 1] === "\n") index += 1;
+      row.push(field);
+      if (row.some((value) => value !== "")) rows.push(row);
+      row = [];
+      field = "";
+    } else {
+      field += character;
+    }
+  }
+  if (field || row.length) {
+    row.push(field);
+    rows.push(row);
+  }
+  const [headers, ...values] = rows;
+  return values.map((value) => Object.fromEntries(headers.map((header, index) => [header, value[index] ?? ""])));
+}
+
+async function readStatsBombRecords(env, request) {
+  const response = await env.ASSETS.fetch(new Request(new URL("/data/StatsBombPenalties.csv", request.url)));
+  if (!response.ok) throw new Error(`StatsBomb asset returned HTTP ${response.status}`);
+  return parseCsv(await response.text());
+}
+
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
-    if (url.pathname !== "/") return new Response("Not found", { status: 404 });
+    if (url.pathname !== "/") return env.ASSETS?.fetch(request) ?? new Response("Not found", { status: 404 });
     if (request.method !== "GET" && request.method !== "HEAD") {
       return new Response("Method not allowed", { status: 405, headers: { Allow: "GET, HEAD" } });
     }
 
     try {
+      const source = url.searchParams.get("source") === "statsbomb" ? "statsbomb" : "premier";
+      if (source === "statsbomb") {
+        const records = await readStatsBombRecords(env, request);
+        return new Response(request.method === "HEAD" ? null : renderPage(url, {
+          source, records, seasons: [], refreshedAt: null,
+        }), {
+          headers: {
+            "content-type": "text/html; charset=utf-8",
+            "cache-control": "no-store",
+            "x-content-type-options": "nosniff",
+            "content-security-policy": "default-src 'none'; style-src 'self'; form-action 'self'; base-uri 'none'; frame-ancestors 'none'",
+          },
+        });
+      }
       const { results: seasons } = await withInitialSchema(env.DB, () => env.DB.prepare(
         "SELECT season FROM penalty_snapshots ORDER BY season DESC",
       ).all());
@@ -25,7 +80,10 @@ export default {
         "SELECT refreshed_at, records FROM penalty_snapshots WHERE season = ?",
       ).bind(season).first();
 
-      return new Response(request.method === "HEAD" ? null : renderPage(url, seasons, season, snapshot), {
+      return new Response(request.method === "HEAD" ? null : renderPage(url, {
+        source, records: snapshot ? JSON.parse(snapshot.records) : [], seasons,
+        refreshedAt: snapshot?.refreshed_at,
+      }), {
         headers: {
           "content-type": "text/html; charset=utf-8",
           "cache-control": "no-store",

@@ -23,3 +23,9 @@ Data is provided by [StrikerAPI](https://strikerapi.com/data/premier-league-shot
 ## Included World Cup dataset
 
 `data/WorldCupShootouts.csv` is a local copy of the World Cup shootout dataset from 1982 through 2022. It contains 354 kick records across 35 shootouts, including the source's zone, foot, goalkeeper direction, target, goal, kick number, and elimination fields. The copy was retrieved from the creator's [GitHub repository](https://github.com/LuigiBizarro/world-cup-penalty-shootouts-82-22), which identifies the original [Kaggle dataset](https://www.kaggle.com/datasets/luigibizarro/world-cup-penalty-shootouts-1982-2022). The Kaggle listing currently shows the license as unknown, so the source and attribution are retained here and the file is presented as source data without modification.
+
+## Included StatsBomb-derived dataset
+
+`data/StatsBombPenalties.csv` is a local copy of the 1,032-record StatsBomb-derived penalty corpus from the [penalty-prediction project](https://github.com/SamiAGOURRAM/penalty-prediction). It includes competition, season, match, minute, shootout status and order, club, kicker, body part, outcome, end-of-goal coordinate, and direction. The website keeps it separate from the World Cup dataset because the two sources do not share universal kick identifiers and use different fields. The public source notes that goalkeeper dive direction is not recorded in this corpus.
+
+The site dataset selector shows the two sources independently. The CSV is also copied to `public/data/StatsBombPenalties.csv` so the Worker can display it without making an API request.

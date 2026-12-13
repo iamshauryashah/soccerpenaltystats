@@ -1,18 +1,33 @@
-const columns = [
-  ["date", "Date"],
-  ["player", "Player"],
-  ["team", "Club"],
-  ["minute", "Minute"],
-  ["outcome", "Outcome"],
-  ["body_part", "Body part"],
-  ["x", "Start X"],
-  ["y", "Start Y"],
-  ["end_x", "End X"],
-  ["end_y", "End Y"],
-  ["period", "Period"],
-  ["game_id", "Match ID"],
-  ["event_id", "Event ID"],
-];
+const sourceDefinitions = {
+  premier: {
+    label: "Premier League · StrikerAPI",
+    title: "Premier League Penalty Records",
+    description: "Browse raw Premier League penalty kick records by season, player, club and outcome.",
+    sourceLink: "https://strikerapi.com/data/premier-league-shot-data",
+    sourceText: "StrikerAPI",
+    columns: [
+      ["date", "Date"], ["player", "Player"], ["team", "Club"], ["minute", "Minute"],
+      ["outcome", "Outcome"], ["body_part", "Body part"], ["x", "Start X"], ["y", "Start Y"],
+      ["end_x", "End X"], ["end_y", "End Y"], ["period", "Period"], ["game_id", "Match ID"],
+      ["event_id", "Event ID"],
+    ],
+    notes: "Coordinates use StrikerAPI’s pitch scale. An em dash indicates a missing value.",
+  },
+  statsbomb: {
+    label: "StatsBomb-derived penalty records",
+    title: "StatsBomb Penalty Records",
+    description: "Browse raw penalty records derived from StatsBomb open event data.",
+    sourceLink: "https://github.com/SamiAGOURRAM/penalty-prediction",
+    sourceText: "StatsBomb-derived dataset",
+    columns: [
+      ["match_id", "Match ID"], ["competition", "Competition"], ["season", "Season"],
+      ["period", "Period"], ["minute", "Minute"], ["is_shootout", "Shootout"],
+      ["shootout_kick_order", "Shootout order"], ["team", "Club"], ["kicker", "Kicker"],
+      ["body_part", "Body part"], ["outcome", "Outcome"], ["end_y", "End Y"], ["direction", "Direction"],
+    ],
+    notes: "StatsBomb-derived records include the kick endpoint across the goal and direction labels. Goalkeeper dive direction is not recorded.",
+  },
+};
 const pageSize = 25;
 const escapes = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" };
 
@@ -37,22 +52,23 @@ function compare(a, b, key, direction) {
   return direction === "asc" ? result : -result;
 }
 
-export function renderPage(url, seasons, season, snapshot) {
-  const records = snapshot ? JSON.parse(snapshot.records) : [];
+export function renderPage(url, { source, records, seasons, refreshedAt }) {
+  const definition = sourceDefinitions[source];
+  const columns = definition.columns;
   const clubs = [...new Set(records.map((record) => record.team).filter(Boolean))].sort();
   const outcomes = [...new Set(records.map((record) => record.outcome).filter(Boolean))].sort();
   const query = url.searchParams;
   const player = (query.get("player") ?? "").trim().slice(0, 100);
   const club = clubs.find((value) => value === query.get("club")) ?? "";
   const outcome = outcomes.find((value) => value === query.get("outcome")) ?? "";
-  const sort = columns.find(([key]) => key === query.get("sort"))?.[0] ?? "date";
+  const sort = columns.find(([key]) => key === query.get("sort"))?.[0] ?? columns[0][0];
   const direction = query.get("direction") === "asc" ? "asc" : "desc";
   const filtered = records.filter((record) =>
-    (!player || String(record.player ?? "").toLowerCase().includes(player.toLowerCase())) &&
+    (!player || String(record.player ?? record.kicker ?? "").toLowerCase().includes(player.toLowerCase())) &&
     (!club || record.team === club) && (!outcome || record.outcome === outcome),
   );
   filtered.sort((a, b) => compare(a, b, sort, direction) ||
-    compare(a, b, "game_id", "asc") || compare(a, b, "event_id", "asc"));
+    compare(a, b, "match_id", "asc") || compare(a, b, "event_id", "asc"));
   const lastPage = Math.max(1, Math.ceil(filtered.length / pageSize));
   const page = Math.min(lastPage, Math.max(1, Number.parseInt(query.get("page"), 10) || 1));
   const visibleRecords = filtered.slice((page - 1) * pageSize, page * pageSize);
@@ -60,7 +76,7 @@ export function renderPage(url, seasons, season, snapshot) {
 
   function link(changes) {
     return escape(`/?${new URLSearchParams({
-      season, player, club, outcome, sort, direction, ...changes,
+      source, season: query.get("season") ?? "", player, club, outcome, sort, direction, ...changes,
     })}`);
   }
 
@@ -77,7 +93,7 @@ export function renderPage(url, seasons, season, snapshot) {
           `<tr>${columns.map(([key]) => `<td>${escape(record[key] ?? "—")}</td>`).join("")}</tr>`,
         ).join("")}</tbody>
       </table>
-    </div>` : `<p class="empty">${records.length ? "No records match these filters." : "No penalty records are available for this season."}</p>`;
+    </div>` : `<p class="empty">${records.length ? "No records match these filters." : "No penalty records are available."}</p>`;
 
   const pager = lastPage > 1 ? `
     <nav class="pager" aria-label="Record pages">
@@ -91,30 +107,29 @@ export function renderPage(url, seasons, season, snapshot) {
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Browse raw Premier League penalty kick records by season, player, club and outcome.">
-  <title>Premier League Penalty Records</title>
+  <meta name="description" content="${escape(definition.description)}">
+  <title>${escape(definition.title)}</title>
   <link rel="stylesheet" href="/style.css">
 </head>
 <body>
   <main>
     <header>
-      <h1>Premier League Penalty Records</h1>
-      <p>Source <a href="https://strikerapi.com/data/premier-league-shot-data">StrikerAPI</a>${snapshot ? ` <span class="separator" aria-hidden="true">·</span> Last updated <time datetime="${escape(snapshot.refreshed_at)}">${escape(snapshot.refreshed_at.slice(0, 10))} UTC</time>` : ""}</p>
+      <h1>${escape(definition.title)}</h1>
+      <p>Source <a href="${definition.sourceLink}">${escape(definition.sourceText)}</a>${refreshedAt ? ` <span class="separator" aria-hidden="true">·</span> Last updated <time datetime="${escape(refreshedAt)}">${escape(refreshedAt.slice(0, 10))} UTC</time>` : ""}</p>
     </header>
     <section aria-label="Records">
-      ${snapshot ? `
-        <form method="get" action="/">
-          <label>Season<select name="season">${options(seasons.map((entry) => entry.season), season, seasonName)}</select></label>
-          <label>Player<input type="search" name="player" value="${escape(player)}" maxlength="100"></label>
-          <label>Club<select name="club"><option value="">All clubs</option>${options(clubs, club)}</select></label>
-          <label>Outcome<select name="outcome"><option value="">All outcomes</option>${options(outcomes, outcome)}</select></label>
-          <input type="hidden" name="sort" value="${sort}">
-          <input type="hidden" name="direction" value="${direction}">
-          <button type="submit">Apply filters</button>
-        </form>
-        ${table}${pager}
-        ${visibleRecords.length ? '<p class="notes">Coordinates use StrikerAPI’s pitch scale. An em dash indicates a missing value.</p>' : ""}
-      ` : '<p class="empty">Penalty records will appear after the first data import.</p>'}
+      <form method="get" action="/">
+        <label>Dataset<select name="source">${options(Object.entries(sourceDefinitions).map(([key]) => key), source, (key) => sourceDefinitions[key].label)}</select></label>
+        ${source === "premier" ? `<label>Season<select name="season">${options(seasons.map((entry) => entry.season), Number(query.get("season")), seasonName)}</select></label>` : ""}
+        <label>Player<input type="search" name="player" value="${escape(player)}" maxlength="100"></label>
+        <label>Club<select name="club"><option value="">All clubs</option>${options(clubs, club)}</select></label>
+        <label>Outcome<select name="outcome"><option value="">All outcomes</option>${options(outcomes, outcome)}</select></label>
+        <input type="hidden" name="sort" value="${escape(sort)}">
+        <input type="hidden" name="direction" value="${escape(direction)}">
+        <button type="submit">Apply filters</button>
+      </form>
+      ${table}${pager}
+      ${visibleRecords.length ? `<p class="notes">${definition.notes}</p>` : ""}
     </section>
   </main>
 </body>

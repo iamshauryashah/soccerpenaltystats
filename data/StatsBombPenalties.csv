@@ -1,0 +1,589 @@
+Warning: truncated output (original token count: 26547)
+Total output lines: 1033
+
+match_id,competition,season,period,minute,is_shootout,shootout_kick_order,team,kicker,kicker_id,body_part,outcome,end_y,direction
+303532,La Liga,2019/2020,2,68,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,43.6,L
+303504,La Liga,2019/2020,1,37,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,42.4,L
+303664,La Liga,2019/2020,1,11,False,,Real Sociedad,Mikel Oyarzabal Ugarte,6685.0,Left Foot,Goal,38.8,C
+303400,La Liga,2019/2020,1,11,False,,Valencia,Maximiliano Gómez González,6297.0,Right Foot,Saved,42.8,L
+303479,La Liga,2019/2020,2,80,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,43.3,L
+303696,La Liga,2019/2020,1,18,False,,Atlético Madrid,Saúl Ñíguez Esclapez,6381.0,Left Foot,Goal,43.3,L
+303696,La Liga,2019/2020,2,49,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,37.6,R
+303696,La Liga,2019/2020,2,61,False,,Atlético Madrid,Saúl Ñíguez Esclapez,6381.0,Left Foot,Goal,43.3,L
+303487,La Liga,2019/2020,1,22,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,36.5,R
+303707,La Liga,2019/2020,1,5,False,,Real Betis,Sergio Canales Madrazo,6673.0,Left Foot,Goal,37.1,R
+303666,La Liga,2019/2020,2,65,False,,Granada,Álvaro Vadillo Cifuentes,24143.0,Right Foot,Goal,37.1,R
+303517,La Liga,2019/2020,2,74,False,,Barcelona,Luis Alberto Suárez Díaz,5246.0,Right Foot,Goal,37.9,R
+22912,Champions League,2018/2019,1,1,False,,Liverpool,Mohamed Salah,3531.0,Left Foot,Goal,42.5,L
+68313,La Liga,2004/2005,1,43,False,,Barcelona,Ronaldo de Assis Moreira,25879.0,Right Foot,Goal,36.5,R
+69329,La Liga,2011/2012,2,94,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Saved,43.3,L
+70219,La Liga,2011/2012,1,23,False,,Real Zaragoza,Ángel Lafita Castillo,26020.0,Right Foot,Saved,42.7,L
+70219,La Liga,2011/2012,2,85,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,38.8,C
+69322,La Liga,2011/2012,2,55,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,42.5,L
+70225,La Liga,2011/2012,2,61,False,,Granada,Guilherme Magdalena Siqueira,26780.0,Left Foot,Goal,38.0,R
+70225,La Liga,2011/2012,2,88,False,,Granada,Guilherme Magdalena Siqueira,26780.0,Left Foot,Goal,43.6,L
+69340,La Liga,2011/2012,1,34,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,38.7,C
+69340,La Liga,2011/2012,2,58,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,43.4,L
+69327,La Liga,2011/2012,2,85,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,38.0,R
+69320,La Liga,2011/2012,2,63,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,43.8,L
+69320,La Liga,2011/2012,2,78,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,43.4,L
+69314,La Liga,2011/2012,1,12,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,42.9,L
+70221,La Liga,2011/2012,1,22,False,,Levante UD,José Javier Barkero Saludes,26226.0,Left Foot,Goal,37.6,R
+70221,La Liga,2011/2012,2,71,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,42.2,L
+69323,La Liga,2011/2012,2,57,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,43.2,L
+3754117,Premier League,2015/2016,1,7,False,,Arsenal,Olivier Giroud,3604.0,Left Foot,Goal,42.9,L
+3754047,Premier League,2015/2016,2,61,False,,Liverpool,James Philip Milner,3473.0,Right Foot,Goal,39.9,C
+3754058,Premier League,2015/2016,2,58,False,,Leicester City,Riyad Mahrez,3814.0,Left Foot,Saved,43.0,L
+3754039,Premier League,2015/2016,1,15,False,,Watford,Troy Deeney,3454.0,Right Foot,Goal,37.9,R
+3754146,Premier League,2015/2016,2,50,False,,Leicester City,Riyad Mahrez,3814.0,Left Foot,Goal,43.5,L
+3754278,Premier League,2015/2016,2,84,False,,AFC Bournemouth,Glenn Murray,3085.0,Right Foot,Saved,43.0,L
+3753972,Premier League,2015/2016,1,38,False,,Swansea City,Jonjo Shelvey,3057.0,Right Foot,Goal,43.8,L
+3753978,Premier League,2015/2016,2,82,False,,Swansea City,Gylfi Þór Sigurðsson,3944.0,Right Foot,Goal,39.5,C
+3754006,Premier League,2015/2016,2,83,False,,West Bromwich Albion,Rickie Lambert,40124.0,Right Foot,Goal,43.5,L
+3754023,Premier League,2015/2016,2,85,False,,Leicester City,Jamie Vardy,10960.0,Right Foot,Goal,42.5,L
+3754025,Premier League,2015/2016,2,49,False,,Chelsea,Oscar dos Santos Emboaba Júnior,40122.0,Right Foot,Goal,42.7,L
+3754056,Premier League,2015/2016,2,90,False,,Stoke City,Marko Arnautović,3325.0,Right Foot,Goal,39.5,C
+3754067,Premier League,2015/2016,1,24,False,,Crystal Palace,Yohan Cabaye,3277.0,Right Foot,Goal,36.7,R
+3754099,Premier League,2015/2016,2,88,False,,Crystal Palace,Yohan Cabaye,3277.0,Right Foot,Goal,42.4,L
+3754057,Premier League,2015/2016,1,25,False,,Tottenham Hotspur,Harry Kane,10955.0,Right Foot,Goal,39.4,C
+3754054,Premier League,2015/2016,2,68,False,,Manchester City,Wilfried Guemiand Bony,3598.0,Right Foot,Off T,42.9,L
+3754185,Premier League,2015/2016,2,86,False,,Watford,Troy Deeney,3454.0,Right Foot,Goal,38.2,R
+3754119,Premier League,2015/2016,1,47,False,,Sunderland,Adam Johnson,42902.0,Left Foot,Goal,43.2,L
+3754167,Premier League,2015/2016,2,88,False,,Manchester City,Gnégnéri Yaya Touré,3087.0,Right Foot,Goal,36.9,R
+3754167,Premier League,2015/2016,2,96,False,,Manchester City,Aleksandar Kolarov,5596.0,Left Foot,Off T,45.5,L
+3754153,Premier League,2015/2016,1,45,False,,Crystal Palace,Connor Wickham,20641.0,Right Foot,Goal,40.8,C
+3754153,Premier League,2015/2016,2,75,False,,Stoke City,Bojan Krkíc Pérez,4913.0,Right Foot,Goal,37.1,R
+3754166,Premier League,2015/2016,1,26,False,,Leicester City,Riyad Mahrez,3814.0,Left Foot,Goal,36.3,R
+3754166,Premier League,2015/2016,2,64,False,,Leicester City,Riyad Mahrez,3814.0,Left Foot,Goal,43.0,L
+3754204,Premier League,2015/2016,1,11,False,,Aston Villa,Scott Sinclair,11117.0,Right Foot,Goal,36.8,R
+3754219,Premier League,2015/2016,2,86,False,,AFC Bournemouth,Charlie Daniels,3345.0,Left Foot,Goal,42.4,L
+3754285,Premier League,2015/2016,2,61,False,,Aston Villa,Jordan Ayew,3450.0,Right Foot,Goal,39.4,C
+3754270,Premier League,2015/2016,2,77,False,,Stoke City,Marko Arnautović,3325.0,Right Foot,Goal,37.4,R
+3754237,Premier League,2015/2016,1,24,False,,Leicester City,Riyad Mahrez,3814.0,Left Foot,Goal,42.8,L
+3754266,Premier League,2015/2016,2,70,False,,Crystal Palace,Yohan Cabaye,3277.0,Right Foot,Goal,38.0,R
+3754269,Premier League,2015/2016,1,3,False,,Stoke City,Bojan Krkíc Pérez,4913.0,Right Foot,Goal,43.3,L
+3754234,Premier League,2015/2016,1,8,False,,Tottenham Hotspur,Harry Kane,10955.0,Right Foot,Goal,42.5,L
+3754286,Premier League,2015/2016,1,29,False,,Watford,Troy Deeney,3454.0,Right Foot,Goal,42.0,L
+3754287,Premier League,2015/2016,1,41,False,,Watford,Troy Deeney,3454.0,Right Foot,Goal,43.1,L
+3754287,Premier League,2015/2016,2,79,False,,Chelsea,Oscar dos Santos Emboaba Júnior,40122.0,Right Foot,Off T,40.1,C
+3754335,Premier League,2015/2016,1,27,False,,Leicester City,Jamie Vardy,10960.0,Right Foot,Goal,38.2,R
+3754297,Premier League,2015/2016,2,90,False,,Manchester United,Juan Manuel Mata García,3294.0,Left Foot,Goal,40.0,C
+3754301,Premier League,2015/2016,2,83,False,,Arsenal,Santiago Cazorla González,11386.0,Right Foot,Wayward,42.8,L
+3754156,Premier League,2015/2016,2,64,False,,Leicester City,Jamie Vardy,10960.0,Right Foot,Goal,39.6,C
+3754156,Premier League,2015/2016,2,74,False,,Watford,Troy Deeney,3454.0,Right Foot,Goal,37.8,R
+3754000,Premier League,2015/2016,2,68,False,,Southampton,Dušan Tadić,3831.0,Left Foot,Goal,43.2,L
+3754003,Premier League,2015/2016,2,69,False,,Manchester United,Ander Herrera Agüera,3606.0,Right Foot,Goal,37.8,R
+3754131,Premier League,2015/2016,2,47,False,,West Ham United,Mark Noble,3874.0,Right Foot,Goal,37.7,R
+3754131,Premier League,2015/2016,2,78,False,,AFC Bournemouth,Callum Wilson,3616.0,Right Foot,Goal,43.3,L
+3754059,Premier League,2015/2016,1,13,False,,West Bromwich Albion,James Morrison,3490.0,Right Foot,Saved,40.1,C
+3754064,Premier League,2015/2016,2,49,False,,Southampton,Sadio Mané,3629.0,Right Foot,Saved,36.8,R
+3753973,Premier League,2015/2016,2,88,False,,Chelsea,Francesc Fàbregas i Soler,3478.0,Right Foot,Goal,43.3,L
+3753994,Premier League,2015/2016,2,74,False,,Southampton,Ryan Bertrand,20045.0,Left Foot,Goal,37.2,R
+3754004,Premier League,2015/2016,2,53,False,,AFC Bournemouth,Charlie Daniels,3345.0,Left Foot,Goal,43.2,L
+3754027,Premier League,2015/2016,2,78,False,,Tottenham Hotspur,Harry Kane,10955.0,Right Foot,Goal,36.4,R
+3754033,Premier League,2015/2016,2,64,False,,Leicester City,Jamie Vardy,10960.0,Right Foot,Goal,36.6,R
+3754033,Premier League,2015/2016,2,71,False,,Leicester City,Jamie Vardy,10960.0,Right Foot,Off T,40.1,C
+3754035,Premier League,2015/2016,1,18,False,,Manchester City,Sergio Leonel Agüero del Castillo,3237.0,Right Foot,Goal,43.3,L
+3754071,Premier League,2015/2016,1,20,False,,Swansea City,Gylfi Þór Sigurðsson,3944.0,Right Foot,Goal,37.5,R
+3754075,Premier League,2015/2016,1,47,False,,Chelsea,Alexandre Rodrigues da Silva,25351.0,Right Foot,Goal,36.6,R
+3754086,Premier League,2015/2016,1,44,False,,West Ham United,Mark Noble,3874.0,Right Foot,Goal,42.5,L
+3754086,Premier League,2015/2016,2,52,False,,West Ham United,Mark Noble,3874.0,Right Foot,Goal,39.8,C
+3754086,Premier League,2015/2016,2,91,False,,Watford,Troy Deeney,3454.0,Right Foot,Saved,39.8,C
+3754088,Premier League,2015/2016,1,8,False,,Manchester United,Wayne Mark Rooney,3538.0,Right Foot,Goal,42.0,L
+3754088,Premier League,2015/2016,2,66,False,,Newcastle United,Aleksandar Mitrović,4269.0,Right Foot,Goal,42.5,L
+3754110,Premier League,2015/2016,1,8,False,,Manchester City,Sergio Leonel Agüero del Castillo,3237.0,Right Foot,Goal,37.0,R
+3754123,Premier League,2015/2016,1,43,False,,Everton,Leighton Baines,3518.0,Left Foot,Goal,39.7,C
+3754127,Premier League,2015/2016,1,10,False,,Everton,Romelu Lukaku Menama,3289.0,Left Foot,Goal,40.1,C
+3754132,Premier League,2015/2016,2,93,False,,Sunderland,Jermain Defoe,3337.0,Right Foot,Goal,42.4,L
+3754147,Premier League,2015/2016,2,52,False,,Tottenham Hotspur,Harry Kane,10955.0,Right Foot,Goal,42.1,L
+3754155,Premier League,2015/2016,2,66,False,,West Bromwich Albion,Saido Berahino,4630.0,Right Foot,Saved,38.2,R
+3754155,Premier League,2015/2016,2,86,False,,West Bromwich Albion,Saido Berahino,4630.0,Right Foot,Saved,43.4,L
+3754163,Premier League,2015/2016,1,16,False,,Swansea City,Gylfi Þór Sigurðsson,3944.0,Right Foot,Goal,36.4,R
+3754168,Premier League,2015/2016,1,34,False,,Southampton,James Ward-Prowse,3328.0,Right Foot,Goal,36.7,R
+3754170,Premier League,2015/2016,2,69,False,,Crystal Palace,Yohan Cabaye,3277.0,Right Foot,Saved,42.3,L
+3754172,Premier League,2015/2016,1,40,False,,Sunderland,Fabio Borini,7171.0,Right Foot,Goal,36.5,R
+3754220,Premier League,2015/2016,2,95,False,,Liverpool,Christian Benteke Liolo,3380.0,Right Foot,Goal,43.4,L
+3754225,Premier League,2015/2016,1,42,False,,West Bromwich Albion,Craig Gardner,9485.0,Right Foot,Saved to Post,36.5,R
+3754227,Premier League,2015/2016,2,83,False,,West Ham United,Andy Carroll,4271.0,Left Foot,Goal,43.2,L
+3754227,Premier League,2015/2016,2,94,False,,Leicester City,José Leonardo Ulloa,3671.0,Right Foot,Goal,43.5,L
+3754229,Premier League,2015/2016,2,65,False,,Chelsea,Francesc Fàbregas i Soler,3478.0,Right Foot,Goal,36.8,R
+3754243,Premier League,2015/2016,2,85,False,,Newcastle United,Aleksandar Mitrović,4269.0,Right Foot,Goal,43.5,L
+3754249,Premier League,2015/2016,2,72,False,,Manchester City,Sergio Leonel Agüero del Castillo,3237.0,Right Foot,Post,44.1,L
+3754250,Premier League,2015/2016,1,32,False,,Leicester City,Riyad Mahrez,3814.0,Left Foot,Saved,38.4,R
+3754252,Premier League,2015/2016,2,87,False,,Everton,Ross Barkley,4275.0,Right Foot,Goal,37.5,R
+3754252,Premier League,2015/2016,2,93,False,,Everton,Ross Barkley,4275.0,Right Foot,Goal,40.0,C
+3754261,Premier League,2015/2016,1,44,False,,Leicester City,Jamie Vardy,10960.0,Right Foot,Goal,42.0,L
+3754277,Premier League,2015/2016,2,68,False,,Everton,Romelu Lukaku Menama,3289.0,Left Foot,Saved,38.1,R
+3754307,Premier League,2015/2016,1,42,False,,Manchester City,Sergio Leonel Agüero del Castillo,3237.0,Right Foot,Goal,37.2,R
+3754308,Premier League,2015/2016,2,60,False,,Watford,Troy Deeney,3454.0,Right Foot,Goal,42.8,L
+3754317,Premier League,2015/2016,1,29,False,,Tottenham Hotspur,Harry Kane,10955.0,Right Foot,Goal,42.6,L
+3754321,Premier League,2015/2016,2,50,False,,Stoke City,Marko Arnautović,3325.0,Right Foot,Goal,38.8,C
+3754322,Premier League,2015/2016,2,79,False,,Manchester City,Sergio Leonel Agüero del Castillo,3237.0,Right Foot,Goal,36.7,R
+3754333,Premier League,2015/2016,2,72,False,,Newcastle United,Georginio Wijnaldum,3567.0,Right Foot,Goal,43.1,L
+3754348,Premier League,2015/2016,2,53,False,,Norwich City,Wes Hoolahan,10966.0,Left Foot,Goal,41.8,L
+3754078,Premier League,2015/2016,2,54,False,,Swansea City,Bafétimbi Gomis,20521.0,Right Foot,Goal,42.5,L
+18241,Champions League,2013/2014,4,119,False,,Real Madrid,Cristiano Ronaldo dos Santos Aveiro,5207.0,Right Foot,Goal,42.4,L
+3922240,African Cup of Nations,2023,1,45,False,,Egypt,Mostafa Mohamed Ahmed Abdallah,66886.0,Right Foot,Goal,43.3,L
+3922240,African Cup of Nations,2023,5,120,True,2.0,Egypt,Mohamed Abdelmonem,69563.0,Right Foot,Goal,36.5,R
+3922240,African Cup of Nations,2023,5,121,True,1.0,Congo DR,Samuel Moutoussamy,4412.0,Left Foot,Goal,43.7,L
+3922240,African Cup of Nations,2023,5,121,True,3.0,Egypt,Mostafa Mohamed Ahmed Abdallah,66886.0,Right Foot,Off T,45.1,L
+3922240,African Cup of Nations,2023,5,122,True,2.0,Congo DR,Arthur Masuaku,3587.0,Left Foot,Off T,41.2,C
+3922240,African Cup of Nations,2023,5,123,True,4.0,Egypt,Omar Marmoush,40761.0,Right Foot,Goal,36.5,R
+3922240,African Cup of Nations,2023,5,124,True,3.0,Congo DR,Grady Diangana,18244.0,Left Foot,Goal,40.8,C
+3922240,African Cup of Nations,2023,5,125,True,5.0,Egypt,Omar Kamal Abdel Wahed,70783.0,Right Foot,Goal,42.3,L
+3922240,African Cup of Nations,2023,5,126,True,4.0,Congo DR,Silas Katompa Mvumpa,13329.0,Right Foot,Goal,43.7,L
+3922240,African Cup of Nations,2023,5,127,True,6.0,Egypt,Mohamed Hany Gamal Eldemerdash,66892.0,Right Foot,Goal,43.5,L
+3922240,African Cup of Nations,2023,5,127,True,5.0,Congo DR,Aaron Tshibola,4753.0,Right Foot,Goal,42.0,L
+3922240,African Cup of Nations,2023,5,128,True,7.0,Egypt,Ahmed Elsayed Ali Elsayed Hegazy,4063.0,Right Foot,Goal,38.3,R
+3922240,African Cup of Nations,2023,5,129,True,6.0,Congo DR,Gedeon Kalulu Kyatengwa,30193.0,Right Foot,Goal,42.9,L
+3922240,African Cup of Nations,2023,5,130,True,8.0,Egypt,Mostafa Fathi,68755.0,Left Foot,Goal,42.7,L
+3922240,African Cup of Nations,2023,5,131,True,7.0,Congo DR,Chancel Mbemba Mangulu,3044.0,Right Foot,Goal,41.4,C
+3922240,African Cup of Nations,2023,5,132,True,9.0,Egypt,Mahmoud Hamada,67728.0,Right Foot,Goal,37.0,R
+3922240,African Cup of Nations,2023,5,132,True,8.0,Congo DR,Henoc Inonga Baka,105946.0,Right Foot,Goal,37.0,R
+3922240,African Cup of Nations,2023,5,133,True,10.0,Egypt,Mohamed Abougabal,66879.0,Right Foot,Post,37.0,R
+3922240,African Cup of Nations,2023,5,134,True,9.0,Congo DR,Lionel Mpasi-Nzau,35413.0,Right Foot,Goal,42.8,L
+3920407,African Cup of Nations,2023,1,13,False,,South Africa,Percy Tau,29367.0,Left Foot,Goal,43.0,L
+3920402,African Cup of Nations,2023,2,70,False,,Burkina Faso,Bertrand Isidore Traoré,2956.0,Left Foot,Goal,41.0,C
+3920405,African Cup of Nations,2023,1,41,False,,Congo DR,Cédric Bakambu,6862.0,Right Foot,Post,36.1,R
+3922658,African Cup of Nations,2023,5,120,True,1.0,Cape Verde Islands,Tiago Manuel Dias Correia,7900.0,Right Foot,Saved,36.9,R
+3922658,African Cup of Nations,2023,5,121,True,1.0,South Africa,Teboho Mokoena,66716.0,Right Foot,Goal,37.7,R
+3922658,African Cup of Nations,2023,5,122,True,2.0,Cape Verde Islands,Willy Afonso Semedo Johnson,28413.0,Right Foot,Saved,37.0,R
+3922658,African Cup of Nations,2023,5,123,True,2.0,South Africa,Zakhele Lerato Lepasa,64607.0,Right Foot,Post,40.5,C
+3922658,African Cup of Nations,2023,5,123,True,3.0,Cape Verde Islands,Laros Duarte,21173.0,Right Foot,Saved,37.1,R
+3922658,African Cup of Nations,2023,5,125,True,3.0,South Africa,Aubrey Maphosa Modiba,65733.0,Left Foot,Saved,42.6,L
+3922658,African Cup of Nations,2023,5,126,True,4.0,Cape Verde Islands,Bryan Alberto Silva Teixeira Jr.,32868.0,Right Foot,Goal,43.2,L
+3922658,African Cup of Nations,2023,5,127,True,4.0,South Africa,Mothobi Mvala,65732.0,Right Foot,Goal,38.5,C
+3922658,African Cup of Nations,2023,5,128,True,5.0,Cape Verde Islands,Erickson Patrick Correia Andrade,50968.0,Left Foot,Saved,42.8,L
+3920410,African Cup of Nations,2023,1,14,False,,Ghana,Jordan Ayew,3450.0,Right Foot,Goal,43.8,L
+3920410,African Cup of Nations,2023,2,69,False,,Ghana,Jordan Ayew,3450.0,Right Foot,Goal,37.1,R
+3920410,African Cup of Nations,2023,2,90,False,,Mozambique,Geny Cipriano Catamo,127300.0,Left Foot,Goal,42.6,L
+3923880,African Cup of Nations,2023,5,120,True,1.0,South Africa,Teboho Mokoena,66716.0,Right Foot,Post,36.0,R
+3923880,African Cup of Nations,2023,5,121,True,1.0,Congo DR,Samuel Moutoussamy,4412.0,Left Foot,Goal,36.4,R
+3923880,African Cup of Nations,2023,5,122,True,2.0,South Africa,Nkosinathi Sibisi,67974.0,Right Foot,Goal,41.7,L
+3923880,African Cup of Nations,2023,5,123,True,2.0,Congo DR,Omenuke Mfulu,18783.0,Right Foot,Goal,40.3,C
+3923880,African Cup of Nations,2023,5,123,True,3.0,South Africa,Thabang Amod Monare,64629.0,Right Foot,Goal,36.9,R
+3923880,African Cup of Nations,2023,5,124,True,3.0,Congo DR,Cédric Bakambu,6862.0,Right Foot,Goal,39.4,C
+3923880,African Cup of Nations,2023,5,125,True,4.0,South Africa,Aubrey Maphosa Modiba,65733.0,Left Foot,Goal,43.2,L
+3923880,African Cup of Nations,2023,5,126,True,4.0,Congo DR,Joris Kayembe Ditu,4939.0,Left Foot,Goal,38.7,C
+3923880,African Cup of Nations,2023,5,127,True,5.0,South Africa,Zakhele Lerato Lepasa,64607.0,Right Foot,Goal,37.6,R
+3923880,African Cup of Nations,2023,5,128,True,5.0,Congo DR,Chancel Mbemba Mangulu,3044.0,Right Foot,Saved,37.7,R
+3923880,African Cup of Nations,2023,5,129,True,6.0,South Africa,Oswin Reagan Appollis,66725.0,Right Foot,Goal,36.8,R
+3923880,African Cup of Nations,2023,5,130,True,6.0,Congo DR,Yoane Wissa,7294.0,Right Foot,Goal,42.8,L
+3923880,African Cup of Nations,2023,5,131,True,7.0,South Africa,Siyanda Xulu,102722.0,Right Foot,Goal,37.1,R
+3923880,African Cup of Nations,2023,5,132,True,7.0,Congo DR,Meschak Elia,35684.0,Right Foot,Saved,38.1,R
+3922837,African Cup of Nations,2023,2,66,False,,Nigeria,William Troost-Ekong,5455.0,Right Foot,Goal,40.7,C
+3922837,African Cup of Nations,2023,2,89,False,,South Africa,Teboho Mokoena,66716.0,Right Foot,Goal,36.8,R
+3922837,African Cup of Nations,2023,5,120,True,2.0,Nigeria,Terem Igobor Moffi,34335.0,Left Foot,Goal,39.8,C
+3922837,African Cup of Nations,2023,5,121,True,2.0,South Africa,Teboho Mokoena,66716.0,Right Foot,Saved,38.1,R
+3922837,African Cup of Nations,2023,5,121,True,3.0,Nigeria,Kenneth Josiah Omeruo,5830.0,Right Foot,Goal,36.6,R
+3922837,African Cup of Nations,2023,5,122,True,3.0,South Africa,Mihlali Samson Mayambela,133003.0,Right Foot,Goal,43.5,L
+3922837,African Cup of Nations,2023,5,123,True,4.0,Nigeria,Temitayo Olufisayo Olaoluwa Aina,11492.0,Right Foot,Off T,37.6,R
+3922837,African Cup of Nations,2023,5,124,True,4.0,South Africa,Evidence Makgopa,65853.0,Right Foot,Saved,38.6,C
+3922837,African Cup of Nations,2023,5,125,True,5.0,Nigeria,William Troost-Ekong,5455.0,Right Foot,Goal,37.0,R
+3922837,African Cup of Nations,2023,5,126,True,5.0,South Africa,Mothobi Mvala,65732.0,Right Foot,Goal,38.4,R
+3922837,African Cup of Nations,2023,5,127,True,6.0,Nigeria,Kelechi Promise Iheanacho,3708.0,Left Foot,Goal,43.7,L
+3922242,African Cup of Nations,2023,2,85,False,,Côte d'Ivoire,Franck Yannick Kessié,7023.0,Right Foot,Goal,41.6,L
+3922242,African Cup of Nations,2023,5,120,True,1.0,Senegal,Kalidou Koulibaly,5675.0,Right Foot,Goal,42.8,L
+3922242,African Cup of Nations,2023,5,121,True,2.0,Côte d'Ivoire,Nicolas Pépé,3013.0,Left Foot,Goal,37.4,R
+3922242,African Cup of Nations,2023,5,122,True,2.0,Senegal,Pape Matar Sarr,50498.0,Right Foot,Goal,37.9,R
+3922242,African Cup of Nations,2023,5,123,True,3.0,Côte d'Ivoire,Christian Kouamé,12496.0,Right Foot,Goal,43.2,L
+3922242,African Cup of Nations,2023,5,124,True,3.0,Senegal,Moussa Niakhate,3198.0,Left Foot,Post,36.0,R
+3922242,African Cup of Nations,2023,5,125,True,4.0,Côte d'Ivoire,Sébastien Haller,8673.0,Right Foot,Goal,37.2,R
+3922242,African Cup of Nations,2023,5,126,True,4.0,Senegal,Cheikh Ahmadou Bamba Mbacke Dieng,88123.0,Right Foot,Goal,36.6,R
+3922242,African Cup of Nations,2023,5,127,True,5.0,Côte d'Ivoire,Serge Aurier,3481.0,Right Foot,Goal,38.0,R
+3922242,African Cup of Nations,2023,5,128,True,5.0,Senegal,Sadio Mané,3629.0,Right Foot,Goal,41.0,C
+3922242,African Cup of Nations,2023,5,129,True,6.0,Côte d'Ivoire,Franck Yannick Kessié,7023.0,Right Foot,Goal,42.7,L
+3922239,African Cup of Nations,2023,2,68,False,,Equatorial Guinea,Emilio Nsue López,13581.0,Right Foot,Post,44.1,L
+3922659,African Cup of Nations,2023,1,16,False,,Mali,Adama Traoré,4464.0,Left Foot,Saved,43.0,L
+3922244,African Cup of Nations,2023,2,56,False,,Burkina Faso,Bertrand Isidore Traoré,2956.0,Left Foot,Goal,36.7,R
+3922356,African Cup of Nations,2023,1,20,False,,Guinea,Mohamed Bayo,8454.0,Right Foot,Goal,42.7,L
+3922356,African Cup of Nations,2023,2,64,False,,Congo DR,Yoane Wissa,7294.0,Right Foot,Goal,36.9,R
+3922243,African Cup of Nations,2023,2,84,False,,Morocco,Achraf Hakimi Mouh,5245.0,Right Foot,Post,38.2,R
+3922241,African Cup of Nations,2023,2,87,False,,Cape Verde Islands,Ryan Isaac Mendes da Graça,40485.0,Right Foot,Goal,40.3,C
+3920385,African Cup of Nations,2023,2,96,False,,Egypt,Mohamed Salah,3531.0,Left Foot,Goal,35.9,R
+3920398,African Cup of Nations,2023,2,54,False,,Nigeria,William Troost-Ekong,5455.0,Right Foot,Goal,40.1,C
+3920392,African Cup of Nations,2023,2,95,False,,Burkina Faso,Bertrand Isidore Traoré,2956.0,Left Foot,Goal,36.6,R
+3920391,African Cup of Nations,2023,1,18,False,,South Africa,Percy Tau,29367.0,Left Foot,Off T,36.8,R
+3920390,African Cup of Nations,2023,2,67,False,,Angola,Cristóvão Paciência Mabululo,128881.0,Right Foot,Goal,38.2,R
+3888754,Copa del Rey,1977/1978,1,8,False,,Barcelona,Carles Rexach i Cerdà,397775.0,Right Foot,Goal,43.2,L
+70282,La Liga,2012/2013,1,38,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,36.7,R
+266724,La Liga,2012/2013,2,57,False,,Mallorca,Víctor Casadesús Castaño,23791.0,Right Foot,Goal,40.2,C
+70304,La Liga,2012/2013,1,25,False,,RC Deportivo La Coruña,Luís Miguel Afonso Fernandes,10325.0,Right Foot,Goal,42.5,L
+70280,La Liga,2012/2013,2,86,False,,Levante UD,José Javier Barkero Saludes,26226.0,Left Foot,Saved,37.7,R
+266433,La Liga,2012/2013,1,28,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,37.5,R
+70260,La Liga,2012/2013,1,27,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,36.6,R
+70292,La Liga,2012/2013,2,73,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,42.4,L
+9880,La Liga,2017/2018,2,86,False,,Valencia,Daniel Parejo Muñoz,6595.0,Right Foot,Goal,43.1,L
+9827,La Liga,2017/2018,2,47,False,,Las Palmas,Jonathan Calleri,6930.0,Right Foot,Goal,43.5,L
+9609,La Liga,2017/2018,1,20,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,36.9,R
+9736,La Liga,2017/2018,2,63,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,41.8,L
+9581,La Liga,2017/2018,1,38,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Saved,36.9,R
+9726,La Liga,2017/2018,2,69,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Saved,42.8,L
+18240,Champions League,2012/2013,2,67,False,,Borussia Dortmund,İlkay Gündoğan,10287.0,Right Foot,Goal,43.0,L
+265963,La Liga,2014/2015,1,8,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,40.4,C
+266916,La Liga,2014/2015,2,55,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,43.5,L
+266916,La Liga,2014/2015,2,80,False,,Rayo Vallecano,Alberto Bueno Calvo,6879.0,Right Foot,Goal,39.5,C
+265866,La Liga,2014/2015,2,84,False,,Barcelona,Neymar da Silva Santos Junior,4320.0,Right Foot,Goal,42.5,L
+267085,La Liga,2014/2015,1,33,False,,Real Madrid,Cristiano Ronaldo dos Santos Aveiro,5207.0,Right Foot,Goal,43.0,L
+70303,La Liga,2014/2015,2,56,False,,Atlético Madrid,Mario Mandžukić,5472.0,Right Foot,Goal,39.6,C
+266794,La Liga,2014/2015,2,54,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,37.7,R
+267343,La Liga,2014/2015,2,52,False,,Granada,Francisco Manuel Rico Castro,25707.0,Right Foot,Goal,43.6,L
+266525,La Liga,2014/2015,1,9,False,,Valencia,Daniel Parejo Muñoz,6595.0,Right Foot,Saved,37.9,R
+266741,La Liga,2014/2015,2,64,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,43.3,L
+266967,La Liga,2014/2015,1,30,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,42.6,L
+266770,La Liga,2014/2015,1,41,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Off T,35.5,R
+16029,La Liga,2018/2019,2,62,False,,Barcelona,Luis Alberto Suárez Díaz,5246.0,Right Foot,Goal,37.2,R
+16182,La Liga,2018/2019,1,42,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,43.6,L
+16182,La Liga,2018/2019,2,84,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Saved,43.1,L
+16157,La Liga,2018/2019,1,31,False,,Valencia,Daniel Parejo Muñoz,6595.0,Right Foot,Goal,36.7,R
+16157,La Liga,2018/2019,1,38,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,41.7,L
+16056,La Liga,2018/2019,2,67,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,43.0,L
+16275,La Liga,2018/2019,2,59,False,,Barcelona,Luis Alberto Suárez Díaz,5246.0,Right Foot,Goal,43.7,L
+15973,La Liga,2018/2019,2,92,False,,Barcelona,Luis Alberto Suárez Díaz,5246.0,Right Foot,Goal,43.1,L
+16205,La Liga,2018/2019,2,50,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,43.1,L
+69307,La Liga,2010/2011,2,83,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,43.5,L
+69305,La Liga,2010/2011,2,52,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,42.1,L
+69295,La Liga,2010/2011,1,32,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,43.4,L
+69270,La Liga,2010/2011,2,69,False,,Getafe,Manuel del Moral Fernández,24507.0,Right Foot,Goal,36.5,R
+69245,La Liga,2010/2011,2,52,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,41.7,L
+69245,La Liga,2010/2011,2,81,False,,Real Madrid,Cristiano Ronaldo dos Santos Aveiro,5207.0,Right Foot,Goal,43.2,L
+69246,La Liga,2010/2011,2,81,False,,Real Sociedad,Xabier Prieto Argarate,6690.0,Right Foot,Goal,39.1,C
+69282,La Liga,2010/2011,2,49,False,,Athletic Club,Andoni Iraola Sagarna,26031.0,Right Foot,Goal,43.2,L
+69286,La Liga,2010/2011,1,35,False,,Racing Santander,Mohamed Gasana Tchité,26490.0,Right Foot,Saved,37.0,R
+3930178,UEFA Euro,2024,2,53,False,,Croatia,Luka Modrić,5463.0,Right Foot,Saved,42.3,L
+3930160,UEFA Euro,2024,2,79,False,,Croatia,Bruno Petković,7693.0,Right Foot,Saved,37.1,R
+3938643,UEFA Euro,2024,2,55,False,,France,Kylian Mbappé Lottin,3009.0,Right Foot,Goal,43.0,L
+3938643,UEFA Euro,2024,2,78,False,,Poland,Robert Lewandowski,5668.0,Right Foot,Goal,36.1,R
+3938641,UEFA Euro,2024,2,77,False,,Austria,Marko Arnautović,3325.0,Right Foot,Goal,42.6,L
+3938642,UEFA Euro,2024,1,48,False,,Georgia,Georges Mikautadze,33234.0,Right Foot,Goal,43.1,L
+3938644,UEFA Euro,2024,2,56,False,,Georgia,Georges Mikautadze,33234.0,Right Foot,Goal,43.7,L
+3942227,UEFA Euro,2024,5,120,True,1.0,England,Cole Palmer,39461.0,Left Foot,Goal,37.3,R
+3942227,UEFA Euro,2024,5,121,True,1.0,Switzerland,Manuel Obafemi Akanji,5549.0,Right Foot,Saved,42.0,L
+3942227,UEFA Euro,2024,5,121,True,2.0,England,Jude Bellingham,30714.0,Right Foot,Goal,43.4,L
+3942227,UEFA Euro,2024,5,122,True,2.0,Switzerland,Fabian Lukas Schär,5537.0,Right Foot,Goal,42.6,L
+3942227,UEFA Euro,2024,5,123,True,3.0,England,Bukayo Saka,22084.0,Left Foot,Goal,43.8,L
+3942227,UEFA Euro,2024,5,124,True,3.0,Switzerland,Xherdan Shaqiri,3533.0,Left Foot,Goal,43.8,L
+3942227,UEFA Euro,2024,5,125,True,4.0,England,Ivan Toney,3834.0,Right Foot,Goal,37.3,R
+3942227,UEFA Euro,2024,5,126,True,4.0,Switzerland,Mohamed Zeki Amdouni,48335.0,Right Foot,Goal,39.7,C
+3942227,UEFA Euro,2024,5,127,True,5.0,England,Trent Alexander-Arnold,3664.0,Right Foot,Goal,36.9,R
+3942819,UEFA Euro,2024,1,17,False,,England,Harry Kane,10955.0,Right Foot,Goal,36.5,R
+3942349,UEFA Euro,2024,5,120,True,1.0,France,Ousmane Dembélé,5477.0,Right Foot,Goal,42.7,L
+3942349,UEFA Euro,2024,5,120,True,1.0,Portugal,Cristiano Ronaldo dos Santos Aveiro,5207.0,Right Foot,Goal,37.1,R
+3942349,UEFA Euro,2024,5,121,True,2.0,France,Youssouf Fofana,11990.0,Right Foot,Goal,39.5,C
+3942349,UEFA Euro,2024,5,122,True,2.0,Portugal,Bernardo Mota Veiga de Carvalho e Silva,3193.0,Left Foot,Goal,43.0,L
+3942349,UEFA Euro,2024,5,123,True,3.0,France,Jules Koundé,4445.0,Right Foot,Goal,36.6,R
+3942349,UEFA Euro,2024,5,124,True,3.0,Portugal,João Félix Sequeira,12041.0,Right Foot,Post,36.0,R
+3942349,UEFA Euro,2024,5,125,True,4.0,France,Bradley Barcola,39420.0,Right Foot,Goal,37.9,R
+3942349,UEFA Euro,2024,5,126,True,4.0,Portugal,Nuno Mendes,41092.0,Left Foot,Goal,43.4,L
+3942349,UEFA Euro,2024,5,127,True,5.0,France,Theo Bernard François Hernández,6704.0,Left Foot,Goal,36.6,R
+3941020,UEFA Euro,2024,3,104,False,,Portugal,Cristiano Ronaldo dos Santos Aveiro,5207.0,Right Foot,Saved to Post,43.1,L
+3941020,UEFA Euro,2024,5,120,True,1.0,Slovenia,Josip Iličić,7139.0,Left Foot,Saved,42.8,L
+3941020,UEFA Euro,2024,5,120,True,2.0,Portugal,Cristiano Ronaldo dos Santos Aveiro,5207.0,Right Foot,Goal,36.6,R
+3941020,UEFA Euro,2024,5,121,True,2.0,Slovenia,Jure Balkovec,30940.0,Left Foot,Saved,37.3,R
+3941020,UEFA Euro,2024,5,122,True,3.0,Portugal,Bruno Miguel Borges Fernandes,5204.0,Right Foot,Goal,37.1,R
+3941020,UEFA Euro,2024,5,123,True,3.0,Slovenia,Benjamin Verbič,16510.0,Right Foot,Saved,37.1,R
+3941020,UEFA Euro,2024,5,124,True,4.0,Portugal,Bernardo Mo…11547 tokens truncated…,Copa America,2024,5,126,True,5.0,Venezuela,Jhonder Leonel Cádiz Fernández,11162.0,Right Foot,Goal,42.5,L
+3942229,Copa America,2024,5,127,True,5.0,Canada,Alphonso Davies,12365.0,Left Foot,Goal,42.0,L
+3942229,Copa America,2024,5,128,True,6.0,Venezuela,Wilker José Ángel Romero,47822.0,Right Foot,Saved,42.6,L
+3942229,Copa America,2024,5,129,True,6.0,Canada,Ismael Koné,133229.0,Right Foot,Goal,38.1,R
+3942228,Copa America,2024,2,61,False,,Ecuador,Enner Remberto Valencia Lastra,28559.0,Right Foot,Post,36.1,R
+3942228,Copa America,2024,5,120,True,1.0,Argentina,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Post,39.2,C
+3942228,Copa America,2024,5,121,True,2.0,Ecuador,Ángel Israel Mena Delgado,28511.0,Left Foot,Saved,42.7,L
+3942228,Copa America,2024,5,122,True,2.0,Argentina,Julián Álvarez,29560.0,Right Foot,Goal,43.3,L
+3942228,Copa America,2024,5,123,True,3.0,Ecuador,Alan Steve Minda García,123625.0,Right Foot,Saved,37.9,R
+3942228,Copa America,2024,5,124,True,3.0,Argentina,Alexis Mac Allister,27886.0,Right Foot,Goal,43.6,L
+3942228,Copa America,2024,5,124,True,4.0,Ecuador,John Yeboah Zamora,21131.0,Left Foot,Goal,43.4,L
+3942228,Copa America,2024,5,125,True,4.0,Argentina,Gonzalo Ariel Montiel,28263.0,Right Foot,Goal,42.8,L
+3942228,Copa America,2024,5,126,True,5.0,Ecuador,Jordy Josué Caicedo Medina,123554.0,Right Foot,Goal,38.8,C
+3942228,Copa America,2024,5,127,True,5.0,Argentina,Nicolás Hernán Otamendi,3090.0,Right Foot,Goal,37.0,R
+3939984,Copa America,2024,1,30,False,,Colombia,Luis Fernando Díaz Marulanda,27158.0,Right Foot,Goal,43.4,L
+3857271,FIFA World Cup,2022,2,102,False,,Iran,Mehdi Taremi,5226.0,Right Foot,Goal,42.3,L
+3857298,FIFA World Cup,2022,2,64,False,,Portugal,Cristiano Ronaldo dos Santos Aveiro,5207.0,Right Foot,Goal,37.8,R
+3857282,FIFA World Cup,2022,2,81,False,,Wales,Gareth Frank Bale,6399.0,Left Foot,Goal,43.4,L
+3857297,FIFA World Cup,2022,1,45,False,,Saudi Arabia,Salem Mohammed Al Dawsari,5187.0,Right Foot,Saved,38.3,R
+3857284,FIFA World Cup,2022,1,32,False,,Germany,İlkay Gündoğan,10287.0,Right Foot,Goal,39.1,C
+3857265,FIFA World Cup,2022,2,57,False,,Poland,Robert Lewandowski,5668.0,Right Foot,Saved,42.9,L
+3857268,FIFA World Cup,2022,1,10,False,,Canada,Alphonso Davies,12365.0,Left Foot,Saved,38.0,R
+3869321,FIFA World Cup,2022,2,72,False,,Argentina,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,43.3,L
+3869321,FIFA World Cup,2022,5,120,True,1.0,Netherlands,Virgil van Dijk,3669.0,Right Foot,Saved,37.2,R
+3869321,FIFA World Cup,2022,5,121,True,2.0,Argentina,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,38.7,C
+3869321,FIFA World Cup,2022,5,121,True,2.0,Netherlands,Steven Berghuis,7745.0,Left Foot,Saved,42.9,L
+3869321,FIFA World Cup,2022,5,122,True,3.0,Argentina,Leandro Daniel Paredes,16308.0,Right Foot,Goal,36.6,R
+3869321,FIFA World Cup,2022,5,123,True,3.0,Netherlands,Teun Koopmeiners,7891.0,Left Foot,Goal,43.7,L
+3869321,FIFA World Cup,2022,5,124,True,4.0,Argentina,Gonzalo Ariel Montiel,28263.0,Right Foot,Goal,42.8,L
+3869321,FIFA World Cup,2022,5,124,True,4.0,Netherlands,Wout Weghorst,7829.0,Right Foot,Goal,36.7,R
+3869321,FIFA World Cup,2022,5,126,True,5.0,Argentina,Enzo Fernandez,38718.0,Right Foot,Off T,35.4,R
+3869321,FIFA World Cup,2022,5,126,True,5.0,Netherlands,Luuk de Jong,20033.0,Right Foot,Goal,37.7,R
+3869321,FIFA World Cup,2022,5,127,True,6.0,Argentina,Lautaro Javier Martínez,11456.0,Right Foot,Goal,36.4,R
+3869685,FIFA World Cup,2022,1,22,False,,Argentina,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,41.8,L
+3869685,FIFA World Cup,2022,2,79,False,,France,Kylian Mbappé Lottin,3009.0,Right Foot,Goal,37.3,R
+3869685,FIFA World Cup,2022,4,117,False,,France,Kylian Mbappé Lottin,3009.0,Right Foot,Goal,36.7,R
+3869685,FIFA World Cup,2022,5,120,True,3.0,France,Kylian Mbappé Lottin,3009.0,Right Foot,Goal,37.6,R
+3869685,FIFA World Cup,2022,5,121,True,2.0,Argentina,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,38.3,R
+3869685,FIFA World Cup,2022,5,121,True,4.0,France,Kingsley Coman,8217.0,Right Foot,Saved,38.2,R
+3869685,FIFA World Cup,2022,5,122,True,3.0,Argentina,Paulo Bruno Exequiel Dybala,5743.0,Left Foot,Goal,40.4,C
+3869685,FIFA World Cup,2022,5,123,True,5.0,France,Aurélien Djani Tchouaméni,10481.0,Right Foot,Off T,35.6,R
+3869685,FIFA World Cup,2022,5,124,True,4.0,Argentina,Leandro Daniel Paredes,16308.0,Right Foot,Goal,37.6,R
+3869685,FIFA World Cup,2022,5,125,True,6.0,France,Randal Kolo Muani,22097.0,Right Foot,Goal,39.3,C
+3869685,FIFA World Cup,2022,5,125,True,5.0,Argentina,Gonzalo Ariel Montiel,28263.0,Right Foot,Goal,37.9,R
+3857267,FIFA World Cup,2022,1,43,False,,Senegal,Ismaïla Sarr,2941.0,Right Foot,Goal,43.4,L
+3857264,FIFA World Cup,2022,1,38,False,,Argentina,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Saved,42.8,L
+3869519,FIFA World Cup,2022,1,33,False,,Argentina,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,42.3,L
+3869354,FIFA World Cup,2022,2,53,False,,England,Harry Kane,10955.0,Right Foot,Goal,36.4,R
+3869354,FIFA World Cup,2022,2,83,False,,England,Harry Kane,10955.0,Right Foot,Off T,38.7,C
+3869420,FIFA World Cup,2022,5,120,True,1.0,Croatia,Nikola Vlašić,3441.0,Right Foot,Goal,39.4,C
+3869420,FIFA World Cup,2022,5,120,True,1.0,Brazil,Rodrygo Silva de Goes,25104.0,Right Foot,Saved,41.9,L
+3869420,FIFA World Cup,2022,5,121,True,2.0,Croatia,Lovro Majer,28914.0,Left Foot,Goal,40.1,C
+3869420,FIFA World Cup,2022,5,122,True,2.0,Brazil,Carlos Henrique Casimiro,5539.0,Right Foot,Goal,36.5,R
+3869420,FIFA World Cup,2022,5,123,True,3.0,Croatia,Luka Modrić,5463.0,Right Foot,Goal,36.9,R
+3869420,FIFA World Cup,2022,5,123,True,3.0,Brazil,Pedro Guilherme Abreu dos Santos,25305.0,Right Foot,Goal,38.5,C
+3869420,FIFA World Cup,2022,5,124,True,4.0,Croatia,Mislav Oršić,16527.0,Right Foot,Goal,36.5,R
+3869420,FIFA World Cup,2022,5,125,True,4.0,Brazil,Marcos Aoás Corrêa,4372.0,Right Foot,Post,35.9,R
+3869220,FIFA World Cup,2022,5,120,True,1.0,Morocco,Abdelhamid Sabiri,3634.0,Right Foot,Goal,43.0,L
+3869220,FIFA World Cup,2022,5,121,True,1.0,Spain,Pablo Sarabia García,6720.0,Left Foot,Post,44.0,L
+3869220,FIFA World Cup,2022,5,121,True,2.0,Morocco,Hakim Ziyech,5237.0,Left Foot,Goal,40.0,C
+3869220,FIFA World Cup,2022,5,122,True,2.0,Spain,Carlos Soler Barragán,6583.0,Right Foot,Saved,42.7,L
+3869220,FIFA World Cup,2022,5,123,True,3.0,Morocco,Badr Banoun,67700.0,Right Foot,Saved,37.2,R
+3869220,FIFA World Cup,2022,5,124,True,3.0,Spain,Sergio Busquets i Burgos,5203.0,Right Foot,Saved,37.3,R
+3869220,FIFA World Cup,2022,5,125,True,4.0,Morocco,Achraf Hakimi Mouh,5245.0,Right Foot,Goal,40.1,C
+3869219,FIFA World Cup,2022,5,120,True,1.0,Japan,Takumi Minamino,8776.0,Right Foot,Saved,41.9,L
+3869219,FIFA World Cup,2022,5,120,True,1.0,Croatia,Nikola Vlašić,3441.0,Right Foot,Goal,36.8,R
+3869219,FIFA World Cup,2022,5,121,True,2.0,Japan,Kaoru Mitoma,37211.0,Right Foot,Saved,37.5,R
+3869219,FIFA World Cup,2022,5,121,True,2.0,Croatia,Marcelo Brozović,5469.0,Right Foot,Goal,39.9,C
+3869219,FIFA World Cup,2022,5,122,True,3.0,Japan,Takuma Asano,8949.0,Right Foot,Goal,41.9,L
+3869219,FIFA World Cup,2022,5,123,True,3.0,Croatia,Marko Livaja,22041.0,Right Foot,Post,36.1,R
+3869219,FIFA World Cup,2022,5,123,True,4.0,Japan,Maya Yoshida,3300.0,Right Foot,Saved,37.5,R
+3869219,FIFA World Cup,2022,5,124,True,4.0,Croatia,Mario Pašalić,11603.0,Right Foot,Goal,36.5,R
+3869253,FIFA World Cup,2022,1,12,False,,Brazil,Neymar da Silva Santos Junior,4320.0,Right Foot,Goal,42.3,L
+3869152,FIFA World Cup,2022,2,98,False,,Poland,Robert Lewandowski,5668.0,Right Foot,Goal,37.4,R
+3857270,FIFA World Cup,2022,2,92,False,,Portugal,Bruno Miguel Borges Fernandes,5204.0,Right Foot,Goal,38.2,R
+3857286,FIFA World Cup,2022,1,15,False,,Ecuador,Enner Remberto Valencia Lastra,28559.0,Right Foot,Goal,43.4,L
+3857300,FIFA World Cup,2022,1,9,False,,Argentina,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,38.7,C
+3857293,FIFA World Cup,2022,1,20,False,,Ghana,André Ayew Pelé,3347.0,Left Foot,Saved,42.3,L
+3857291,FIFA World Cup,2022,1,30,False,,Spain,Ferrán Torres García,6748.0,Right Foot,Goal,37.3,R
+7554,FIFA World Cup,2018,1,21,False,,England,Harry Kane,10955.0,Right Foot,Goal,36.6,R
+7554,FIFA World Cup,2018,1,45,False,,England,Harry Kane,10955.0,Right Foot,Goal,37.8,R
+7538,FIFA World Cup,2018,2,64,False,,Sweden,Andreas Granqvist,5607.0,Right Foot,Goal,43.0,L
+7585,FIFA World Cup,2018,2,56,False,,England,Harry Kane,10955.0,Right Foot,Goal,40.3,C
+7585,FIFA World Cup,2018,5,120,True,1.0,Colombia,Radamel Falcao García Zárate,3445.0,Right Foot,Goal,39.7,C
+7585,FIFA World Cup,2018,5,121,True,2.0,England,Harry Kane,10955.0,Right Foot,Goal,36.2,R
+7585,FIFA World Cup,2018,5,121,True,2.0,Colombia,Juan Guillermo Cuadrado Bello,5689.0,Right Foot,Goal,37.0,R
+7585,FIFA World Cup,2018,5,122,True,3.0,England,Marcus Rashford,3318.0,Right Foot,Goal,36.2,R
+7585,FIFA World Cup,2018,5,123,True,3.0,Colombia,Luis Fernando Muriel Fruto,6334.0,Right Foot,Goal,42.0,L
+7585,FIFA World Cup,2018,5,123,True,4.0,England,Jordan Brian Henderson,3532.0,Right Foot,Saved,43.8,L
+7585,FIFA World Cup,2018,5,124,True,4.0,Colombia,Andrés Mateus Uribe Villa,6193.0,Right Foot,Post,43.4,L
+7585,FIFA World Cup,2018,5,125,True,5.0,England,Kieran Trippier,3308.0,Right Foot,Goal,37.0,R
+7585,FIFA World Cup,2018,5,126,True,5.0,Colombia,Carlos Arturo Bacca Ahumada,5688.0,Right Foot,Saved,38.9,C
+7585,FIFA World Cup,2018,5,127,True,6.0,England,Eric Dier,10956.0,Right Foot,Goal,36.4,R
+7561,FIFA World Cup,2018,2,75,False,,Iceland,Gylfi Þór Sigurðsson,3944.0,Right Foot,Goal,40.7,C
+7540,FIFA World Cup,2018,2,72,False,,Egypt,Mohamed Salah,3531.0,Left Foot,Goal,43.4,L
+7531,FIFA World Cup,2018,2,63,False,,Argentina,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Saved,38.3,R
+7557,FIFA World Cup,2018,2,52,False,,Portugal,Cristiano Ronaldo dos Santos Aveiro,5207.0,Right Foot,Saved,42.4,L
+7557,FIFA World Cup,2018,2,92,False,,Iran,Karim Ansarifard,5231.0,Right Foot,Goal,42.6,L
+7553,FIFA World Cup,2018,1,25,False,,Mexico,Carlos Alberto Vela Garrido,5560.0,Left Foot,Goal,41.5,C
+7576,FIFA World Cup,2018,1,3,False,,Portugal,Cristiano Ronaldo dos Santos Aveiro,5207.0,Right Foot,Goal,43.8,L
+7537,FIFA World Cup,2018,1,34,False,,Tunisia,Ferjani Sassi,5650.0,Right Foot,Goal,36.4,R
+7580,FIFA World Cup,2018,1,12,False,,France,Antoine Griezmann,5487.0,Left Foot,Goal,38.3,R
+7581,FIFA World Cup,2018,4,115,False,,Croatia,Luka Modrić,5463.0,Right Foot,Saved,43.0,L
+7581,FIFA World Cup,2018,5,120,True,1.0,Denmark,Christian Dannemann Eriksen,3043.0,Right Foot,Saved,36.6,R
+7581,FIFA World Cup,2018,5,120,True,2.0,Croatia,Milan Badelj,6305.0,Right Foot,Saved,38.7,C
+7581,FIFA World Cup,2018,5,121,True,2.0,Denmark,Simon Thorup Kjær,5534.0,Right Foot,Goal,42.8,L
+7581,FIFA World Cup,2018,5,122,True,3.0,Croatia,Andrej Kramarić,5460.0,Right Foot,Goal,37.0,R
+7581,FIFA World Cup,2018,5,123,True,3.0,Denmark,Michael Krohn-Dehli,6356.0,Right Foot,Goal,37.0,R
+7581,FIFA World Cup,2018,5,124,True,4.0,Croatia,Luka Modrić,5463.0,Right Foot,Goal,40.3,C
+7581,FIFA World Cup,2018,5,125,True,4.0,Denmark,Lasse Schöne,5520.0,Right Foot,Saved,36.2,R
+7581,FIFA World Cup,2018,5,126,True,5.0,Croatia,Josip Pivarić,6308.0,Left Foot,Saved,36.6,R
+7581,FIFA World Cup,2018,5,127,True,5.0,Denmark,Nicolai Jørgensen,5522.0,Right Foot,Saved,41.5,C
+7581,FIFA World Cup,2018,5,128,True,6.0,Croatia,Ivan Rakitić,5470.0,Right Foot,Goal,37.2,R
+7549,FIFA World Cup,2018,2,82,False,,Iceland,Gylfi Þór Sigurðsson,3944.0,Right Foot,Off T,43.2,L
+7529,FIFA World Cup,2018,2,70,False,,Croatia,Luka Modrić,5463.0,Right Foot,Goal,36.2,R
+7568,FIFA World Cup,2018,2,92,False,,Costa Rica,Bryan Ruiz González,5592.0,Left Foot,Post,43.2,L
+7530,FIFA World Cup,2018,2,57,False,,France,Antoine Griezmann,5487.0,Left Foot,Goal,43.8,L
+7530,FIFA World Cup,2018,2,61,False,,Australia,Mile Jedinak,5489.0,Right Foot,Goal,42.0,L
+7547,FIFA World Cup,2018,1,37,False,,Australia,Mile Jedinak,5489.0,Right Foot,Goal,42.4,L
+8658,FIFA World Cup,2018,1,37,False,,France,Antoine Griezmann,5487.0,Left Foot,Goal,37.6,R
+7582,FIFA World Cup,2018,1,40,False,,Russia,Artem Dzyuba,5195.0,Right Foot,Goal,43.0,L
+7582,FIFA World Cup,2018,5,120,True,1.0,Spain,Andrés Iniesta Luján,5216.0,Right Foot,Goal,42.0,L
+7582,FIFA World Cup,2018,5,120,True,2.0,Russia,Fyodor Smolov,5194.0,Right Foot,Goal,37.4,R
+7582,FIFA World Cup,2018,5,121,True,2.0,Spain,Gerard Piqué Bernabéu,5213.0,Right Foot,Goal,36.2,R
+7582,FIFA World Cup,2018,5,122,True,3.0,Russia,Sergei Ignashevich,5174.0,Right Foot,Goal,43.4,L
+7582,FIFA World Cup,2018,5,122,True,3.0,Spain,Jorge Resurrección Merodio,5199.0,Right Foot,Saved,37.8,R
+7582,FIFA World Cup,2018,5,123,True,4.0,Russia,Aleksandr Golovin,5177.0,Right Foot,Goal,38.5,C
+7582,FIFA World Cup,2018,5,124,True,4.0,Spain,Sergio Ramos García,5201.0,Right Foot,Goal,37.8,R
+7582,FIFA World Cup,2018,5,124,True,5.0,Russia,Denis Cheryshev,5186.0,Left Foot,Goal,40.5,C
+7582,FIFA World Cup,2018,5,125,True,5.0,Spain,Iago Aspas Juncal,5217.0,Left Foot,Saved,39.1,C
+7552,FIFA World Cup,2018,1,6,False,,Belgium,Eden Hazard,3621.0,Right Foot,Goal,37.0,R
+7532,FIFA World Cup,2018,1,45,False,,Peru,Christian Alberto Cueva Bravo,5519.0,Right Foot,Off T,40.1,C
+7564,FIFA World Cup,2018,2,50,False,,Nigeria,Victor Moses,3963.0,Right Foot,Goal,42.2,L
+7566,FIFA World Cup,2018,2,61,False,,Sweden,Andreas Granqvist,5607.0,Right Foot,Goal,36.2,R
+8652,FIFA World Cup,2018,5,121,True,1.0,Russia,Fyodor Smolov,5194.0,Right Foot,Saved,38.1,R
+8652,FIFA World Cup,2018,5,121,True,1.0,Croatia,Marcelo Brozović,5469.0,Right Foot,Goal,43.6,L
+8652,FIFA World Cup,2018,5,122,True,2.0,Russia,Alan Dzagoev,5180.0,Right Foot,Goal,43.2,L
+8652,FIFA World Cup,2018,5,123,True,2.0,Croatia,Mateo Kovačić,5456.0,Right Foot,Saved,43.8,L
+8652,FIFA World Cup,2018,5,124,True,3.0,Russia,Mário Figueira Fernandes,5170.0,Right Foot,Off T,35.2,R
+8652,FIFA World Cup,2018,5,125,True,3.0,Croatia,Luka Modrić,5463.0,Right Foot,Goal,37.6,R
+8652,FIFA World Cup,2018,5,125,True,4.0,Russia,Sergei Ignashevich,5174.0,Right Foot,Goal,37.0,R
+8652,FIFA World Cup,2018,5,126,True,4.0,Croatia,Domagoj Vida,5468.0,Right Foot,Goal,36.6,R
+8652,FIFA World Cup,2018,5,127,True,5.0,Russia,Daler Kuzyaev,5179.0,Right Foot,Goal,36.2,R
+8652,FIFA World Cup,2018,5,127,True,5.0,Croatia,Ivan Rakitić,5470.0,Right Foot,Goal,36.6,R
+7559,FIFA World Cup,2018,1,40,False,,Saudi Arabia,Fahad Mosaed Al Muwallad Al Harbi,5190.0,Right Foot,Saved,37.6,R
+7559,FIFA World Cup,2018,1,50,False,,Saudi Arabia,Salman Mohammed Al Faraj,5178.0,Left Foot,Goal,37.4,R
+3895292,1. Bundesliga,2023/2024,1,52,False,,Bayer Leverkusen,Florian Wirtz,40724.0,Right Foot,Goal,37.5,R
+3895340,1. Bundesliga,2023/2024,1,46,False,,Bayer Leverkusen,Victor Okoh Boniface,32289.0,Right Foot,Goal,39.6,C
+3895302,1. Bundesliga,2023/2024,1,24,False,,Bayer Leverkusen,Victor Okoh Boniface,32289.0,Right Foot,Goal,42.9,L
+3895333,1. Bundesliga,2023/2024,2,57,False,,Bayer Leverkusen,Exequiel Alejandro Palacios,28268.0,Right Foot,Goal,43.5,L
+3895333,1. Bundesliga,2023/2024,2,88,False,,Bayer Leverkusen,Victor Okoh Boniface,32289.0,Right Foot,Goal,40.2,C
+3895074,1. Bundesliga,2023/2024,2,93,False,,Bayer Leverkusen,Exequiel Alejandro Palacios,28268.0,Right Foot,Goal,36.9,R
+3895086,1. Bundesliga,2023/2024,2,73,False,,Bayer Leverkusen,Victor Okoh Boniface,32289.0,Right Foot,Goal,40.7,C
+3895182,1. Bundesliga,2023/2024,1,29,False,,Bayer Leverkusen,Patrik Schick,7044.0,Left Foot,Goal,37.2,R
+3888787,FIFA U20 World Cup,1979,2,72,False,,Argentina U20,Hugo Alvez,397991.0,Right Foot,Goal,39.9,C
+267212,La Liga,2016/2017,2,54,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,43.0,L
+267101,La Liga,2016/2017,2,66,False,,Barcelona,Javier Alejandro Mascherano,5506.0,Right Foot,Goal,39.3,C
+266440,La Liga,2016/2017,1,44,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,40.0,C
+266033,La Liga,2016/2017,2,93,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,36.5,R
+267432,La Liga,2016/2017,2,69,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Saved,41.3,C
+267432,La Liga,2016/2017,2,74,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,43.7,L
+266952,La Liga,2016/2017,2,81,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,41.1,C
+267596,La Liga,2016/2017,2,89,False,,Barcelona,Lionel Andrés Messi Cuccittini,5503.0,Left Foot,Goal,36.8,R
+68334,La Liga,2006/2007,1,28,False,,Barcelona,Ronaldo de Assis Moreira,25879.0,Right Foot,Saved,38.7,C
+69162,La Liga,2006/2007,1,4,False,,Barcelona,Ronaldo de Assis Moreira,25879.0,Right Foot,Goal,37.5,R
+68335,La Liga,2006/2007,1,12,False,,Real Madrid,Ruud van Nistelrooy,19729.0,Right Foot,Goal,42.4,L
+68329,La Liga,2006/2007,1,27,False,,Barcelona,Ronaldo de Assis Moreira,25879.0,Right Foot,Goal,43.6,L
+69154,La Liga,2006/2007,1,25,False,,Racing Santander,Ezequiel Marcelo Garay,6891.0,Right Foot,Saved,37.0,R
+69159,La Liga,2006/2007,1,30,False,,Mallorca,Jonás Manuel Gutiérrez,25997.0,Right Foot,Saved,38.1,R
+68340,La Liga,2006/2007,2,91,False,,Barcelona,Ronaldo de Assis Moreira,25879.0,Right Foot,Goal,43.6,L
+69174,La Liga,2006/2007,1,39,False,,Barcelona,Ronaldo de Assis Moreira,25879.0,Right Foot,Goal,43.5,L
+69174,La Liga,2006/2007,2,72,False,,RC Deportivo La Coruña,Fabián Larry Estoyanoff Poggio,25947.0,Right Foot,Saved,43.1,L
+3749493,Premier League,2003/2004,1,34,False,,Arsenal,Thierry Henry,15516.0,Right Foot,Goal,38.1,R
+3749296,Premier League,2003/2004,1,38,False,,Arsenal,Thierry Henry,15516.0,Right Foot,Goal,41.8,L
+3749257,Premier League,2003/2004,2,46,False,,Arsenal,Thierry Henry,15516.0,Right Foot,Goal,37.4,R
+3749133,Premier League,2003/2004,2,52,False,,Arsenal,Thierry Henry,15516.0,Right Foot,Goal,43.1,L
+3749528,Premier League,2003/2004,2,79,False,,Arsenal,Thierry Henry,15516.0,Right Foot,Goal,39.6,C
+3749552,Premier League,2003/2004,2,93,False,,Manchester United,Ruud van Nistelrooy,19729.0,Right Foot,Post,37.5,R
+3749068,Premier League,2003/2004,2,93,False,,Tottenham Hotspur,Robbie Keane,11348.0,Right Foot,Goal,43.1,L
+3749453,Premier League,2003/2004,1,32,False,,Arsenal,Thierry Henry,15516.0,Right Foot,Goal,40.9,C
+3749153,Premier League,2003/2004,1,37,False,,Arsenal,Thierry Henry,15516.0,Right Foot,Goal,42.6,L
+3749153,Premier League,2003/2004,2,85,False,,Middlesbrough,Massimo Maccarone,40252.0,Right Foot,Goal,37.3,R
+3749526,Premier League,2003/2004,1,26,False,,Charlton Athletic,Paolo Di Canio,40375.0,Right Foot,Goal,39.2,C
+3879551,Serie A,2015/2016,2,62,False,,Lazio,Lucas Rodrigo Biglia,5510.0,Right Foot,Goal,40.7,C
+3879575,Serie A,2015/2016,1,40,False,,Hellas Verona,Giampaolo Pazzini,6686.0,Right Foot,Goal,37.8,R
+3879863,Serie A,2015/2016,1,18,False,,Atalanta,Gianpaolo Bellini,386607.0,Right Foot,Goal,37.1,R
+3879825,Serie A,2015/2016,1,5,False,,Lazio,Antonio Candreva,7776.0,Right Foot,Goal,43.3,L
+3879628,Serie A,2015/2016,1,37,False,,AC Milan,M''Baye Babacar Niang,5661.0,Right Foot,Goal,39.1,C
+3879628,Serie A,2015/2016,2,86,False,,Sampdoria,Eder Citadin Martins,7000.0,Right Foot,Goal,42.8,L
+3879699,Serie A,2015/2016,1,17,False,,Napoli,Lorenzo Insigne,7037.0,Right Foot,Goal,37.0,R
+3879703,Serie A,2015/2016,2,65,False,,Lazio,Antonio Candreva,7776.0,Right Foot,Goal,37.1,R
+3879703,Serie A,2015/2016,2,83,False,,Chievo,Alberto Paloschi,6950.0,Right Foot,Saved,36.5,R
+3879653,Serie A,2015/2016,1,2,False,,Fiorentina,Josip Iličić,7139.0,Left Foot,Goal,43.3,L
+3879632,Serie A,2015/2016,2,81,False,,Atalanta,Germán Gustavo Denis,49439.0,Right Foot,Goal,41.7,L
+3879566,Serie A,2015/2016,2,75,False,,Genoa,Diego Perotti,7456.0,Right Foot,Goal,42.8,L
+3879585,Serie A,2015/2016,1,30,False,,AC Milan,Carlos Arturo Bacca Ahumada,5688.0,Right Foot,Goal,37.0,R
+3879838,Serie A,2015/2016,1,43,False,,Lazio,Antonio Candreva,7776.0,Right Foot,Saved,38.2,R
+3879839,Serie A,2015/2016,2,89,False,,Fiorentina,Nikola Kalinić,7033.0,Right Foot,Saved,42.9,L
+3879833,Serie A,2015/2016,2,51,False,,Juventus,Paulo Bruno Exequiel Dybala,5743.0,Left Foot,Goal,36.8,R
+3879828,Serie A,2015/2016,1,34,False,,Torino,Andrea Belotti,7471.0,Right Foot,Goal,43.2,L
+3879828,Serie A,2015/2016,2,88,False,,AS Roma,Francesco Totti,15780.0,Right Foot,Goal,36.7,R
+3879832,Serie A,2015/2016,1,1,False,,Palermo,Franco Damián Vázquez,6719.0,Left Foot,Goal,43.4,L
+3879832,Serie A,2015/2016,1,10,False,,Atalanta,Marco Borriello,8871.0,Left Foot,Goal,37.3,R
+3879792,Serie A,2015/2016,1,29,False,,Chievo,Valter Birsa,7045.0,Left Foot,Saved,38.2,R
+3879794,Serie A,2015/2016,2,76,False,,Atalanta,Mauricio Ricardo Pinilla Ferreira,36770.0,Right Foot,Saved,37.0,R
+3879786,Serie A,2015/2016,1,22,False,,Napoli,Gonzalo Gerardo Higuaín,5497.0,Right Foot,Goal,43.0,L
+3879784,Serie A,2015/2016,1,19,False,,Genoa,Alessio Cerci,7702.0,Left Foot,Goal,40.2,C
+3879784,Serie A,2015/2016,1,46,False,,Genoa,Alessio Cerci,7702.0,Left Foot,Goal,43.3,L
+3879782,Serie A,2015/2016,2,89,False,,Carpi,Jonathan de Guzmán,8675.0,Right Foot,Goal,43.3,L
+3879772,Serie A,2015/2016,1,21,False,,Torino,Ciro Immobile,7788.0,Right Foot,Off T,43.5,L
+3879772,Serie A,2015/2016,2,77,False,,Lazio,Lucas Rodrigo Biglia,5510.0,Right Foot,Goal,36.7,R
+3879754,Serie A,2015/2016,2,76,False,,Torino,Maximiliano Gastón López,8193.0,Right Foot,Saved,43.4,L
+3879748,Serie A,2015/2016,1,28,False,,Hellas Verona,Luca Toni,20252.0,Right Foot,Saved,37.4,R
+3879748,Serie A,2015/2016,2,70,False,,Chievo,Sergio Pellissier,8644.0,Right Foot,Goal,43.4,L
+3879745,Serie A,2015/2016,1,18,False,,Torino,Ciro Immobile,7788.0,Right Foot,Goal,36.7,R
+3879741,Serie A,2015/2016,1,28,False,,Chievo,Valter Birsa,7045.0,Left Foot,Goal,37.9,R
+3879740,Serie A,2015/2016,2,72,False,,Frosinone,Daniel Ciofani,13613.0,Right Foot,Goal,38.0,R
+3879737,Serie A,2015/2016,2,89,False,,Lazio,Antonio Candreva,7776.0,Right Foot,Goal,36.5,R
+3879732,Serie A,2015/2016,2,71,False,,Chievo,Valter Birsa,7045.0,Left Foot,Goal,37.7,R
+3878559,Serie A,2015/2016,1,8,False,,Atalanta,Mauricio Ricardo Pinilla Ferreira,36770.0,Right Foot,Saved,37.6,R
+3879624,Serie A,2015/2016,2,69,False,,Lazio,Antonio Candreva,7776.0,Right Foot,Goal,36.9,R
+3879874,Serie A,2015/2016,2,73,False,,Lazio,Miroslav Klose,19286.0,Right Foot,Goal,43.4,L
+3879871,Serie A,2015/2016,1,35,False,,Carpi,Simone Verdi,7170.0,Right Foot,Goal,43.3,L
+3879871,Serie A,2015/2016,2,78,False,,Udinese,Antonio Di Natale,19846.0,Right Foot,Goal,36.9,R
+3879870,Serie A,2015/2016,1,14,False,,Juventus,Paulo Bruno Exequiel Dybala,5743.0,Left Foot,Goal,36.3,R
+3879864,Serie A,2015/2016,1,42,False,,Hellas Verona,Luca Toni,20252.0,Right Foot,Goal,38.5,C
+3879864,Serie A,2015/2016,2,93,False,,Juventus,Paulo Bruno Exequiel Dybala,5743.0,Left Foot,Goal,37.4,R
+3879859,Serie A,2015/2016,1,11,False,,Carpi,Jerry Uche Mbakogu,32608.0,Right Foot,Saved,43.6,L
+3879859,Serie A,2015/2016,1,40,False,,Carpi,Jerry Uche Mbakogu,32608.0,Right Foot,Saved,42.9,L
+3879858,Serie A,2015/2016,1,39,False,,AC Milan,Carlos Arturo Bacca Ahumada,5688.0,Right Foot,Goal,36.9,R
+3879853,Serie A,2015/2016,2,83,False,,Lazio,Antonio Candreva,7776.0,Right Foot,Goal,37.2,R
+3879851,Serie A,2015/2016,2,47,False,,AC Milan,Mario Barwuah Balotelli,3371.0,Right Foot,Saved,37.6,R
+3879851,Serie A,2015/2016,2,91,False,,AC Milan,Jérémy Ménez,20300.0,Right Foot,Goal,36.3,R
+3879846,Serie A,2015/2016,2,71,False,,Hellas Verona,Giampaolo Pazzini,6686.0,Right Foot,Goal,43.8,L
+3879835,Serie A,2015/2016,2,46,False,,Chievo,Sergio Pellissier,8644.0,Right Foot,Goal,37.8,R
+3879831,Serie A,2015/2016,2,88,False,,Sassuolo,Domenico Berardi,7131.0,Left Foot,Saved,43.6,L
+3879827,Serie A,2015/2016,1,34,False,,Napoli,Manolo Gabbiadini,3949.0,Left Foot,Goal,36.7,R
+3879818,Serie A,2015/2016,2,92,False,,Torino,Andrea Belotti,7471.0,Right Foot,Goal,36.5,R
+3879811,Serie A,2015/2016,1,46,False,,Napoli,Lorenzo Insigne,7037.0,Right Foot,Goal,36.3,R
+3879805,Serie A,2015/2016,1,4,False,,AC Milan,Luiz Adriano de Souza da Silva,21272.0,Right Foot,Goal,43.6,L
+3879803,Serie A,2015/2016,1,13,False,,Udinese,Bruno Miguel Borges Fernandes,5204.0,Right Foot,Goal,42.6,L
+3879803,Serie A,2015/2016,1,25,False,,Udinese,Bruno Miguel Borges Fernandes,5204.0,Right Foot,Saved,38.0,R
+3879801,Serie A,2015/2016,1,16,False,,Inter Milan,Mauro Emanuel Icardi Rivero,6987.0,Right Foot,Goal,43.1,L
+3879801,Serie A,2015/2016,2,72,False,,Torino,Andrea Belotti,7471.0,Right Foot,Goal,37.0,R
+3879790,Serie A,2015/2016,2,47,False,,Torino,Andrea Belotti,7471.0,Right Foot,Goal,37.6,R
+3879767,Serie A,2015/2016,1,47,False,,Fiorentina,Josip Iličić,7139.0,Left Foot,Goal,43.5,L
+3879766,Serie A,2015/2016,1,40,False,,Sassuolo,Domenico Berardi,7131.0,Left Foot,Goal,41.4,C
+3879761,Serie A,2015/2016,2,74,False,,Carpi,Simone Verdi,7170.0,Right Foot,Goal,43.3,L
+3879759,Serie A,2015/2016,2,83,False,,Juventus,Álvaro Borja Morata Martín,3477.0,Right Foot,Goal,43.4,L
+3879753,Serie A,2015/2016,2,69,False,,Empoli,Massimo Maccarone,40252.0,Right Foot,Goal,43.2,L
+3879752,Serie A,2015/2016,2,56,False,,Genoa,Alessio Cerci,7702.0,Left Foot,Goal,36.4,R
+3879752,Serie A,2015/2016,2,89,False,,Udinese,Antonio Di Natale,19846.0,Right Foot,Saved,42.1,L
+3879731,Serie A,2015/2016,2,68,False,,Napoli,Gonzalo Gerardo Higuaín,5497.0,Right Foot,Goal,37.3,R
+3879725,Serie A,2015/2016,2,76,False,,Frosinone,Federico Dionisi,24235.0,Right Foot,Goal,43.7,L
+3879721,Serie A,2015/2016,1,32,False,,AC Milan,M''Baye Babacar Niang,5661.0,Right Foot,Goal,43.6,L
+3879718,Serie A,2015/2016,2,66,False,,Empoli,Riccardo Saponara,7150.0,Right Foot,Saved,39.2,C
+3879717,Serie A,2015/2016,2,87,False,,Sassuolo,Domenico Berardi,7131.0,Left Foot,Post,40.9,C
+3879712,Serie A,2015/2016,2,69,False,,Inter Milan,Mauro Emanuel Icardi Rivero,6987.0,Right Foot,Post,44.2,L
+3879710,Serie A,2015/2016,2,86,False,,Bologna,Mattia Destro,8103.0,Right Foot,Goal,37.4,R
+3879709,Serie A,2015/2016,2,73,False,,Carpi,Matteo Mancosu,15415.0,Right Foot,Goal,37.8,R
+3879708,Serie A,2015/2016,1,31,False,,Atalanta,Germán Gustavo Denis,49439.0,Right Foot,Saved,42.0,L
+3879694,Serie A,2015/2016,2,70,False,,Lazio,Antonio Candreva,7776.0,Right Foot,Goal,37.6,R
+3879693,Serie A,2015/2016,1,25,False,,Juventus,Paulo Bruno Exequiel Dybala,5743.0,Right Foot,Goal,37.0,R
+3879691,Serie A,2015/2016,2,60,False,,Hellas Verona,Giampaolo Pazzini,6686.0,Right Foot,Goal,43.0,L
+3879689,Serie A,2015/2016,2,54,False,,Carpi,Jerry Uche Mbakogu,32608.0,Right Foot,Goal,37.1,R
+3879687,Serie A,2015/2016,1,8,False,,Torino,Ciro Immobile,7788.0,Right Foot,Goal,37.0,R
+3879686,Serie A,2015/2016,1,2,False,,Sassuolo,Diego Falcinelli,8093.0,Left Foot,Goal,37.7,R
+3879681,Serie A,2015/2016,2,94,False,,Sassuolo,Domenico Berardi,7131.0,Left Foot,Goal,43.5,L
+3879680,Serie A,2015/2016,1,36,False,,Bologna,Mattia Destro,8103.0,Right Foot,Saved,40.7,C
+3879679,Serie A,2015/2016,1,29,False,,Napoli,Gonzalo Gerardo Higuaín,5497.0,Right Foot,Goal,38.8,C
+3879669,Serie A,2015/2016,1,32,False,,Torino,Fabio Quagliarella,7011.0,Right Foot,Goal,36.6,R
+3879661,Serie A,2015/2016,2,51,False,,Napoli,Marek Hamšík,7025.0,Right Foot,Goal,43.1,L
+3879661,Serie A,2015/2016,2,90,False,,Napoli,Marek Hamšík,7025.0,Right Foot,Off T,37.0,R
+3879659,Serie A,2015/2016,2,86,False,,Lazio,Antonio Candreva,7776.0,Right Foot,Saved,37.5,R
+3879654,Serie A,2015/2016,2,67,False,,Chievo,Alberto Paloschi,6950.0,Right Foot,Saved,42.4,L
+3879652,Serie A,2015/2016,2,56,False,,Hellas Verona,Luca Toni,20252.0,Right Foot,Goal,39.3,C
+3879646,Serie A,2015/2016,2,61,False,,Fiorentina,Josip Iličić,7139.0,Left Foot,Goal,36.4,R
+3879640,Serie A,2015/2016,2,88,False,,Chievo,Alberto Paloschi,6950.0,Right Foot,Goal,37.0,R
+3879639,Serie A,2015/2016,2,93,False,,Torino,Maximiliano Gastón López,8193.0,Right Foot,Goal,36.6,R
+3879629,Serie A,2015/2016,1,21,False,,Frosinone,Daniel Ciofani,13613.0,Right Foot,Goal,36.6,R
+3879617,Serie A,2015/2016,2,51,False,,AS Roma,Miralem Pjanić,6947.0,Right Foot,Goal,37.3,R
+3879617,Serie A,2015/2016,2,71,False,,AS Roma,Edin Džeko,6973.0,Right Foot,Goal,37.0,R
+3879617,Serie A,2015/2016,2,86,False,,Bologna,Mattia Destro,8103.0,Right Foot,Goal,43.1,L
+3879616,Serie A,2015/2016,1,9,False,,Fiorentina,Josip Iličić,7139.0,Left Foot,Goal,43.2,L
+3879610,Serie A,2015/2016,1,9,False,,AS Roma,Edin Džeko,6973.0,Right Foot,Goal,39.3,C
+3879602,Serie A,2015/2016,1,30,False,,Fiorentina,Khouma El Hadji Babacar,7125.0,Right Foot,Goal,41.5,C
+3879580,Serie A,2015/2016,2,78,False,,Juventus,Paul Pogba,20004.0,Right Foot,Saved,37.8,R
+3879573,Serie A,2015/2016,1,6,False,,Sassuolo,Domenico Berardi,7131.0,Left Foot,Goal,43.4,L
+3879571,Serie A,2015/2016,2,62,False,,Atalanta,Luca Cigarini,8420.0,Right Foot,Goal,36.9,R
+3879561,Serie A,2015/2016,1,5,False,,Fiorentina,Josip Iličić,7139.0,Left Foot,Goal,36.7,R
+3879559,Serie A,2015/2016,2,51,False,,Juventus,Paulo Bruno Exequiel Dybala,5743.0,Left Foot,Goal,37.1,R
+3879558,Serie A,2015/2016,2,74,False,,Torino,Maximiliano Gastón López,8193.0,Right Foot,Goal,43.1,L
+3879550,Serie A,2015/2016,1,3,False,,Fiorentina,Josip Iličić,7139.0,Left Foot,Goal,43.0,L
+3879547,Serie A,2015/2016,2,76,False,,Carpi,Ryder Matos Santos,7696.0,Right Foot,Saved,42.2,L
+3878609,Serie A,2015/2016,2,59,False,,Juventus,Paul Pogba,20004.0,Right Foot,Goal,37.7,R
+3878599,Serie A,2015/2016,1,6,False,,Sassuolo,Nicola Sansone,6859.0,Right Foot,Saved,42.7,L
+3878599,Serie A,2015/2016,2,85,False,,Atalanta,Maximiliano Nicol Moralez,12759.0,Right Foot,Saved,42.4,L
+3878596,Serie A,2015/2016,2,48,False,,Hellas Verona,Luca Toni,20252.0,Right Foot,Goal,38.5,C
+3878594,Serie A,2015/2016,2,82,False,,Juventus,Paulo Bruno Exequiel Dybala,5743.0,Left Foot,Goal,42.9,L
+3878558,Serie A,2015/2016,2,56,False,,Sampdoria,Eder Citadin Martins,7000.0,Right Foot,Goal,36.5,R
+3878552,Serie A,2015/2016,2,88,False,,Inter Milan,Stevan Jovetić,3434.0,Right Foot,Goal,43.1,L
+3878545,Serie A,2015/2016,1,13,False,,Sampdoria,Eder Citadin Martins,7000.0,Right Foot,Goal,41.2,C
+3878545,Serie A,2015/2016,2,92,False,,Carpi,Andrea Lazzari,387475.0,Left Foot,Saved,37.9,R
+3878542,Serie A,2015/2016,2,55,False,,Fiorentina,Josip Iličić,7139.0,Left Foot,Goal,43.7,L
+7541,FIFA World Cup,2018,1,5,False,,Japan,Shinji Kagawa,5684.0,Right Foot,Goal,41.5,C
