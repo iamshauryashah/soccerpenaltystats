@@ -13,3 +13,7 @@ crons = ["0 14 * * *"]
 [[d1_databases]]
 binding = "DB"
 database_name = "soccerpenaltystats"
+
+[[services]]
+binding = "AUTH_SERVICE"
+service = "user-management"
