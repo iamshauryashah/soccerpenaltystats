@@ -1,3 +1,4 @@
+import { pageAccess } from './page-access.mjs';
 import { refreshPenalties } from "./import.mjs";
 import { renderPage } from "./page.mjs";
 import { withInitialSchema } from "./database.mjs";
@@ -67,6 +68,8 @@ async function readPremierRecords(env, ctx, url) {
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
+    const denied = await pageAccess(request,env);
+    if(denied)return denied;
     if (url.pathname !== "/") return env.ASSETS?.fetch(request) ?? new Response("Not found", { status: 404 });
     if (request.method !== "GET" && request.method !== "HEAD") {
       return new Response("Method not allowed", { status: 405, headers: { Allow: "GET, HEAD" } });
